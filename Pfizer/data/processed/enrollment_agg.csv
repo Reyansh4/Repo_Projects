@@ -1,0 +1,501 @@
+trial_id,site_id,region,disease_area,date,enrolled_patients,target_patients,screen_failures,avg_screen_time_days
+T100,S15,Europe,Neurology,2023-08-11,12,261,4,6.7
+T102,S40,South America,Oncology,2024-01-09,10,259,4,12.7
+T103,S16,South America,Cardiology,2023-07-17,6,251,1,10.8
+T106,S20,North America,Infectious Disease,2023-02-07,3,275,1,10.0
+T107,S22,Europe,Cardiology,2023-10-12,13,448,3,5.2
+T108,S22,South America,Cardiology,2024-04-20,7,499,3,8.9
+T109,S30,Europe,Oncology,2024-03-25,2,283,1,7.9
+T111,S19,Asia,Oncology,2023-07-01,15,345,2,8.3
+T115,S48,North America,Cardiology,2023-12-25,13,461,3,11.7
+T119,S30,North America,Infectious Disease,2023-08-15,19,359,3,6.0
+T121,S10,North America,Neurology,2023-10-06,3,354,1,7.6
+T125,S32,North America,Oncology,2023-01-03,1,401,3,11.4
+T127,S1,South America,Infectious Disease,2023-01-24,11,228,4,7.3
+T130,S48,South America,Cardiology,2023-01-18,5,400,2,8.4
+T132,S11,South America,Neurology,2023-01-17,13,480,0,4.1
+T132,S25,Asia,Neurology,2023-10-19,14,457,3,4.7
+T132,S48,South America,Cardiology,2023-05-06,9,215,0,5.3
+T140,S24,South America,Oncology,2024-02-29,17,441,0,10.5
+T144,S48,North America,Cardiology,2023-03-01,3,348,0,11.5
+T146,S15,South America,Cardiology,2023-03-19,6,235,1,11.5
+T148,S20,South America,Oncology,2023-06-12,15,468,4,6.6
+T151,S17,South America,Infectious Disease,2023-12-21,15,435,1,13.1
+T151,S37,South America,Oncology,2024-02-05,18,271,3,8.1
+T155,S47,Europe,Infectious Disease,2023-11-20,4,469,0,6.6
+T157,S44,Europe,Infectious Disease,2023-05-03,6,246,1,4.4
+T158,S20,North America,Infectious Disease,2024-02-04,7,408,4,12.0
+T158,S38,South America,Infectious Disease,2024-02-12,6,416,2,12.1
+T159,S43,South America,Cardiology,2023-08-23,5,304,3,5.0
+T159,S8,South America,Oncology,2024-01-28,9,208,3,5.1
+T160,S16,South America,Oncology,2024-01-06,5,407,3,7.8
+T160,S4,North America,Neurology,2023-10-16,8,357,0,9.7
+T162,S35,South America,Infectious Disease,2023-11-25,1,363,1,12.7
+T162,S7,South America,Cardiology,2024-02-01,11,271,2,10.8
+T165,S25,North America,Oncology,2023-10-04,5,369,2,13.3
+T165,S29,Asia,Cardiology,2023-06-22,10,471,3,7.3
+T167,S5,South America,Oncology,2023-05-11,14,469,0,9.5
+T169,S20,Asia,Neurology,2024-02-19,17,240,1,10.2
+T169,S27,North America,Cardiology,2023-10-18,8,281,2,4.3
+T170,S30,North America,Oncology,2024-04-06,1,211,1,12.4
+T170,S33,North America,Oncology,2023-09-01,10,224,4,11.0
+T170,S45,Europe,Oncology,2024-02-17,17,378,4,8.0
+T171,S20,South America,Oncology,2023-03-18,2,449,1,9.8
+T172,S35,Asia,Oncology,2023-10-13,10,230,1,9.2
+T172,S45,Europe,Oncology,2023-10-22,1,211,0,12.4
+T173,S7,Europe,Neurology,2023-04-13,11,474,4,12.8
+T174,S31,Asia,Cardiology,2024-03-24,14,377,3,4.2
+T175,S21,North America,Infectious Disease,2024-03-30,1,407,1,13.7
+T177,S21,South America,Cardiology,2023-12-14,5,487,3,8.8
+T180,S18,Europe,Cardiology,2023-03-07,17,386,4,11.4
+T180,S21,Asia,Oncology,2023-08-27,11,394,3,4.5
+T181,S26,North America,Neurology,2023-03-24,19,400,4,11.8
+T182,S41,Europe,Cardiology,2024-02-14,17,301,2,5.6
+T183,S33,North America,Oncology,2024-03-02,16,424,0,4.9
+T187,S49,South America,Neurology,2023-08-28,3,425,1,3.9
+T189,S9,Asia,Cardiology,2023-01-14,2,208,4,9.0
+T193,S36,Asia,Neurology,2023-06-10,3,450,0,13.5
+T194,S40,Asia,Oncology,2023-02-20,13,321,1,10.9
+T195,S29,South America,Neurology,2023-01-19,1,445,1,4.7
+T195,S35,Asia,Infectious Disease,2023-12-26,8,346,3,6.5
+T196,S15,Asia,Neurology,2023-11-10,10,395,1,9.0
+T199,S10,Asia,Oncology,2023-02-22,1,263,0,3.8
+T199,S18,Asia,Neurology,2023-11-11,15,441,4,3.7
+T200,S27,South America,Infectious Disease,2023-12-20,8,394,0,7.4
+T200,S40,Asia,Cardiology,2023-11-24,10,403,3,12.7
+T202,S18,Europe,Neurology,2024-03-29,8,283,2,7.2
+T203,S50,Europe,Cardiology,2023-03-28,15,495,4,9.4
+T204,S27,Europe,Infectious Disease,2023-02-19,13,389,4,3.9
+T204,S3,Europe,Cardiology,2023-01-10,18,408,1,11.8
+T206,S1,Europe,Neurology,2024-04-26,19,330,3,9.6
+T208,S13,South America,Neurology,2023-07-26,4,417,4,9.6
+T209,S47,Asia,Neurology,2024-05-01,15,406,3,12.9
+T211,S2,Europe,Oncology,2023-12-01,15,333,1,3.3
+T212,S14,Europe,Oncology,2023-06-14,10,473,0,6.4
+T214,S15,North America,Oncology,2023-07-12,13,210,4,8.5
+T214,S33,South America,Oncology,2023-01-02,9,280,1,5.9
+T214,S4,Europe,Infectious Disease,2023-08-16,1,426,2,8.7
+T217,S41,North America,Oncology,2023-07-04,17,392,1,9.4
+T218,S16,Europe,Cardiology,2024-04-30,1,292,3,3.5
+T222,S3,Europe,Neurology,2024-02-24,7,285,3,13.8
+T223,S9,South America,Neurology,2023-10-01,8,468,1,10.3
+T227,S48,North America,Infectious Disease,2023-03-05,12,363,2,4.1
+T228,S11,North America,Infectious Disease,2023-09-05,2,237,3,4.5
+T231,S48,North America,Oncology,2023-09-06,13,450,0,11.3
+T234,S47,South America,Oncology,2024-03-17,1,208,0,11.4
+T235,S16,Asia,Infectious Disease,2024-04-04,3,387,2,13.1
+T235,S20,Asia,Oncology,2023-10-30,8,216,1,9.0
+T237,S13,Europe,Oncology,2024-04-28,18,442,4,6.3
+T241,S37,Europe,Infectious Disease,2023-06-07,13,426,1,3.4
+T242,S26,South America,Neurology,2023-05-25,15,387,0,4.1
+T242,S28,North America,Infectious Disease,2023-01-08,3,327,2,5.7
+T243,S12,Asia,Infectious Disease,2023-12-07,13,203,1,4.2
+T246,S27,South America,Neurology,2023-05-23,3,351,0,11.0
+T256,S28,North America,Oncology,2023-06-15,7,295,0,12.6
+T256,S45,North America,Neurology,2023-08-04,19,376,3,7.5
+T258,S39,North America,Neurology,2024-01-24,8,405,0,10.9
+T259,S36,North America,Neurology,2024-05-04,10,223,3,9.5
+T259,S7,South America,Neurology,2023-02-15,9,297,2,11.1
+T261,S2,Europe,Neurology,2023-07-15,1,352,3,6.7
+T261,S25,Asia,Oncology,2024-04-10,3,442,1,11.9
+T261,S5,Europe,Cardiology,2024-02-11,7,210,4,10.8
+T263,S23,Asia,Infectious Disease,2023-02-10,10,226,4,10.0
+T263,S39,Asia,Neurology,2023-06-17,7,238,0,7.1
+T265,S50,South America,Neurology,2023-08-07,11,219,2,9.3
+T266,S35,Europe,Neurology,2023-04-04,17,224,1,5.5
+T267,S39,Asia,Neurology,2023-04-20,16,415,3,5.8
+T268,S13,South America,Neurology,2024-01-07,5,226,1,9.8
+T269,S49,South America,Cardiology,2023-09-10,5,375,2,3.6
+T270,S42,Europe,Cardiology,2023-12-30,8,361,2,13.8
+T275,S23,Europe,Infectious Disease,2023-04-16,19,216,1,12.0
+T282,S41,South America,Oncology,2023-07-24,8,306,2,4.0
+T287,S17,Asia,Oncology,2023-12-09,19,238,1,12.0
+T290,S7,South America,Oncology,2024-02-16,18,413,0,6.8
+T294,S28,Asia,Oncology,2023-12-04,15,225,4,13.0
+T294,S32,South America,Oncology,2023-11-09,8,477,1,10.2
+T294,S39,North America,Oncology,2024-01-25,15,472,0,12.8
+T296,S30,North America,Infectious Disease,2023-03-16,7,268,4,5.3
+T296,S42,North America,Infectious Disease,2023-12-03,5,257,3,8.1
+T303,S42,Asia,Neurology,2023-08-03,6,414,2,4.3
+T303,S5,Europe,Infectious Disease,2023-01-26,13,297,4,11.6
+T305,S29,North America,Cardiology,2023-09-21,18,436,1,8.4
+T308,S32,Asia,Oncology,2024-05-11,9,376,4,9.4
+T309,S24,South America,Neurology,2024-03-10,18,365,0,6.4
+T314,S8,Europe,Oncology,2023-04-07,5,330,1,7.8
+T315,S31,Europe,Neurology,2024-05-08,5,219,3,5.6
+T316,S34,South America,Oncology,2023-09-16,6,314,0,6.0
+T316,S43,North America,Neurology,2023-05-12,13,316,3,8.6
+T317,S8,North America,Oncology,2023-05-17,16,281,4,10.0
+T318,S3,Europe,Cardiology,2024-01-03,4,211,0,12.8
+T318,S6,Europe,Neurology,2024-04-01,8,202,2,7.6
+T319,S1,North America,Oncology,2023-10-28,2,312,2,3.7
+T320,S23,South America,Oncology,2023-02-16,14,467,1,8.6
+T322,S46,Asia,Infectious Disease,2024-01-27,9,427,2,11.0
+T323,S36,Asia,Cardiology,2023-01-20,1,477,3,6.6
+T324,S3,North America,Oncology,2023-04-27,18,224,4,5.0
+T324,S40,Asia,Infectious Disease,2023-06-06,15,307,2,11.4
+T325,S27,Asia,Neurology,2023-10-11,4,244,2,10.2
+T325,S38,North America,Neurology,2023-02-01,16,241,1,7.8
+T328,S41,North America,Neurology,2023-01-07,14,414,1,3.1
+T330,S15,South America,Oncology,2023-10-03,9,380,1,9.2
+T333,S2,South America,Cardiology,2023-03-21,2,347,4,8.8
+T334,S14,South America,Infectious Disease,2023-10-17,7,238,4,6.8
+T334,S47,Asia,Cardiology,2023-05-04,1,487,1,11.0
+T335,S5,South America,Infectious Disease,2023-10-09,19,332,4,13.8
+T338,S18,Asia,Cardiology,2023-03-26,6,272,2,13.8
+T338,S46,Europe,Neurology,2023-01-21,18,434,1,11.1
+T340,S8,Europe,Neurology,2024-02-22,8,359,2,12.3
+T342,S15,North America,Cardiology,2023-12-29,15,214,3,6.0
+T343,S49,Europe,Oncology,2023-10-24,1,423,4,8.8
+T344,S10,Asia,Cardiology,2024-03-14,6,342,4,10.2
+T345,S30,South America,Neurology,2023-08-22,6,466,4,12.3
+T346,S34,South America,Infectious Disease,2023-08-24,11,322,1,11.8
+T348,S48,Europe,Oncology,2023-11-04,6,432,0,13.4
+T350,S28,Europe,Neurology,2023-04-19,11,279,4,13.1
+T350,S37,Europe,Cardiology,2024-04-07,15,286,0,6.2
+T350,S6,South America,Oncology,2023-01-06,13,258,3,5.4
+T352,S35,Europe,Infectious Disease,2024-02-26,13,347,1,4.4
+T352,S45,Asia,Oncology,2023-05-26,14,297,0,7.4
+T353,S10,North America,Cardiology,2023-10-02,11,244,0,13.6
+T354,S6,South America,Neurology,2023-12-02,8,278,2,3.7
+T355,S14,Asia,Oncology,2023-12-12,4,356,1,13.6
+T357,S11,North America,Cardiology,2023-06-28,4,202,2,11.7
+T367,S28,South America,Oncology,2024-03-09,15,393,0,8.6
+T369,S13,South America,Oncology,2023-05-30,14,382,4,11.1
+T369,S5,South America,Neurology,2023-07-21,9,347,2,4.6
+T370,S2,North America,Cardiology,2023-02-27,7,481,3,6.3
+T370,S6,North America,Neurology,2024-04-29,2,234,3,11.2
+T371,S16,North America,Cardiology,2023-09-11,9,483,4,6.1
+T371,S16,South America,Infectious Disease,2024-01-11,9,292,3,8.6
+T371,S21,South America,Oncology,2023-05-24,15,307,0,13.9
+T371,S28,Asia,Cardiology,2024-03-15,19,305,1,13.3
+T371,S29,Asia,Cardiology,2024-04-03,5,496,4,11.1
+T373,S12,Europe,Neurology,2023-04-09,6,307,2,13.4
+T373,S49,Asia,Infectious Disease,2023-07-08,9,492,1,10.4
+T374,S28,South America,Infectious Disease,2023-05-10,17,449,2,9.0
+T376,S25,South America,Neurology,2023-04-23,8,280,3,12.3
+T378,S49,South America,Cardiology,2024-05-05,2,492,4,12.8
+T381,S4,Asia,Infectious Disease,2023-01-05,16,319,1,8.9
+T384,S23,South America,Neurology,2023-03-30,19,328,4,11.9
+T384,S28,Europe,Infectious Disease,2023-02-04,5,216,0,3.4
+T384,S43,South America,Oncology,2023-02-14,14,367,4,4.7
+T385,S25,Europe,Infectious Disease,2023-12-10,19,470,0,7.2
+T385,S37,Asia,Infectious Disease,2023-10-25,17,212,0,4.3
+T388,S16,North America,Neurology,2024-05-06,3,203,2,5.0
+T391,S43,South America,Infectious Disease,2024-04-09,2,224,2,11.3
+T392,S8,North America,Oncology,2024-01-15,9,373,0,10.3
+T396,S13,South America,Oncology,2023-03-23,15,443,1,13.7
+T400,S13,Asia,Neurology,2023-07-13,6,261,1,3.8
+T400,S45,North America,Neurology,2023-03-09,15,431,4,3.2
+T403,S48,Asia,Infectious Disease,2024-01-26,15,435,2,3.9
+T405,S25,North America,Neurology,2023-07-29,11,461,4,13.3
+T406,S18,South America,Cardiology,2024-04-24,19,236,0,8.2
+T407,S18,South America,Oncology,2024-03-20,3,422,3,5.9
+T409,S12,North America,Neurology,2024-04-15,4,372,2,12.1
+T414,S9,South America,Oncology,2023-08-21,14,297,0,12.6
+T419,S46,Europe,Infectious Disease,2023-09-23,11,461,1,3.7
+T421,S2,South America,Infectious Disease,2024-02-03,2,404,3,8.2
+T421,S46,South America,Oncology,2024-03-13,18,321,1,6.3
+T422,S43,North America,Cardiology,2023-05-16,11,414,4,12.6
+T423,S13,North America,Cardiology,2023-05-08,14,481,0,12.2
+T423,S35,Asia,Oncology,2024-03-22,10,403,3,10.4
+T423,S7,North America,Oncology,2024-03-08,19,302,2,10.6
+T431,S45,Europe,Oncology,2023-08-13,6,415,2,3.3
+T432,S28,South America,Infectious Disease,2023-04-29,19,467,1,13.8
+T438,S38,Europe,Neurology,2023-10-21,6,276,1,5.8
+T444,S36,Europe,Cardiology,2023-02-18,19,372,1,3.5
+T446,S45,Europe,Neurology,2023-10-05,14,390,3,3.6
+T447,S38,North America,Oncology,2023-11-28,15,206,3,8.0
+T448,S16,South America,Cardiology,2023-02-13,17,418,3,8.7
+T448,S20,Asia,Cardiology,2023-07-11,2,494,4,12.1
+T451,S46,Asia,Oncology,2024-05-10,6,249,4,3.4
+T452,S12,South America,Neurology,2023-02-25,2,380,3,11.1
+T457,S49,Europe,Oncology,2024-04-05,19,213,1,6.1
+T462,S2,North America,Infectious Disease,2023-11-14,7,216,0,8.1
+T463,S2,Europe,Neurology,2023-04-06,17,490,4,7.8
+T467,S16,South America,Neurology,2023-02-23,17,329,0,3.1
+T470,S12,Europe,Oncology,2023-06-05,11,215,3,3.1
+T470,S15,North America,Oncology,2023-03-14,11,351,3,9.9
+T471,S36,North America,Oncology,2023-08-17,17,468,1,6.3
+T473,S44,Europe,Oncology,2023-04-03,10,241,3,13.2
+T478,S40,North America,Infectious Disease,2024-04-08,8,211,1,13.0
+T479,S22,Europe,Neurology,2023-04-05,10,238,3,7.1
+T482,S1,South America,Infectious Disease,2023-08-05,2,208,4,12.2
+T482,S22,Asia,Oncology,2023-09-27,3,291,1,7.5
+T487,S16,Asia,Neurology,2023-03-06,5,312,4,10.3
+T488,S2,Europe,Cardiology,2024-01-08,8,271,0,3.9
+T488,S8,Asia,Cardiology,2023-04-22,4,348,1,8.1
+T489,S18,North America,Infectious Disease,2023-03-29,10,216,2,11.2
+T489,S48,Europe,Neurology,2023-02-21,4,245,3,3.8
+T490,S14,South America,Neurology,2023-06-24,9,438,0,10.7
+T494,S44,South America,Cardiology,2023-06-23,3,435,4,7.5
+T499,S10,North America,Cardiology,2024-01-10,17,344,3,11.8
+T505,S12,North America,Neurology,2024-03-16,4,322,3,12.6
+T505,S33,North America,Neurology,2023-05-20,1,472,3,8.1
+T508,S19,South America,Oncology,2023-09-24,9,415,2,13.0
+T508,S48,North America,Cardiology,2023-06-04,14,360,4,9.1
+T510,S2,Asia,Cardiology,2024-01-05,4,470,4,4.7
+T510,S24,South America,Infectious Disease,2023-05-09,2,285,3,11.1
+T512,S2,South America,Neurology,2023-11-26,6,450,3,12.6
+T513,S37,South America,Neurology,2024-02-23,17,279,1,8.2
+T516,S15,Asia,Infectious Disease,2023-11-08,19,236,3,7.5
+T516,S5,Asia,Neurology,2023-12-31,11,362,4,4.5
+T520,S22,Europe,Oncology,2023-11-16,6,392,2,11.6
+T529,S24,North America,Oncology,2023-01-31,1,327,3,10.6
+T529,S42,South America,Neurology,2024-03-03,8,488,3,12.4
+T532,S17,North America,Infectious Disease,2023-01-16,18,436,4,12.3
+T532,S30,South America,Oncology,2023-06-20,13,435,4,12.7
+T532,S4,South America,Neurology,2023-12-08,2,298,3,10.2
+T532,S44,Europe,Infectious Disease,2023-02-12,19,333,3,3.7
+T533,S25,Asia,Neurology,2023-11-15,4,211,3,3.6
+T533,S37,South America,Oncology,2024-01-16,11,249,1,10.0
+T533,S50,Europe,Infectious Disease,2023-09-15,15,423,1,5.7
+T538,S25,North America,Infectious Disease,2023-06-02,3,203,3,6.9
+T541,S32,Asia,Oncology,2023-11-13,1,391,4,11.9
+T545,S10,Asia,Cardiology,2023-07-14,5,425,0,3.6
+T548,S21,Europe,Oncology,2023-09-28,3,258,2,6.8
+T548,S22,South America,Oncology,2024-04-11,14,321,4,3.2
+T553,S22,South America,Infectious Disease,2023-12-15,11,329,1,6.2
+T559,S30,South America,Oncology,2023-12-06,12,484,2,8.5
+T559,S36,South America,Oncology,2023-02-02,6,240,0,5.8
+T562,S6,South America,Oncology,2023-09-30,8,368,3,3.2
+T564,S3,Europe,Infectious Disease,2023-07-16,6,398,4,11.6
+T564,S42,Europe,Oncology,2023-03-31,17,416,0,10.2
+T565,S43,Europe,Oncology,2024-01-14,8,226,3,13.8
+T568,S40,Asia,Infectious Disease,2024-03-21,10,240,3,13.0
+T569,S28,Europe,Infectious Disease,2024-03-26,1,310,4,8.1
+T569,S43,North America,Cardiology,2023-05-22,17,358,1,5.7
+T570,S27,Asia,Infectious Disease,2023-03-03,12,495,3,5.0
+T573,S21,Asia,Oncology,2023-12-11,4,484,2,11.5
+T573,S33,South America,Oncology,2023-04-21,8,463,1,11.3
+T578,S43,South America,Infectious Disease,2023-11-17,1,221,0,5.2
+T579,S31,Asia,Neurology,2023-06-26,18,264,0,9.8
+T584,S35,South America,Neurology,2023-11-03,19,273,0,4.8
+T584,S35,Europe,Oncology,2023-11-06,3,259,3,10.4
+T586,S29,Europe,Neurology,2023-09-08,2,289,4,13.5
+T588,S25,Asia,Cardiology,2024-02-07,17,473,3,8.4
+T592,S42,Europe,Oncology,2024-01-02,12,479,3,5.0
+T597,S31,South America,Infectious Disease,2023-10-27,15,354,1,11.0
+T597,S40,Asia,Cardiology,2023-08-30,6,208,0,8.5
+T597,S50,Asia,Oncology,2024-01-01,12,480,3,5.2
+T598,S11,Asia,Cardiology,2024-01-23,19,421,0,8.8
+T600,S34,Europe,Oncology,2023-08-14,4,202,4,12.1
+T605,S26,South America,Cardiology,2023-06-09,6,233,4,5.2
+T611,S20,Asia,Cardiology,2023-05-19,4,302,1,4.8
+T612,S30,Asia,Oncology,2023-07-22,3,262,1,6.6
+T614,S26,North America,Infectious Disease,2024-02-08,11,294,0,12.1
+T617,S28,North America,Infectious Disease,2023-01-22,15,203,3,8.2
+T618,S18,South America,Oncology,2024-04-02,15,326,2,3.5
+T619,S16,North America,Oncology,2023-08-01,6,253,3,10.0
+T619,S37,North America,Oncology,2023-07-25,5,425,2,5.4
+T620,S45,South America,Infectious Disease,2024-02-13,1,488,1,4.1
+T621,S20,North America,Neurology,2023-06-08,18,369,1,11.2
+T626,S2,South America,Infectious Disease,2023-10-23,15,494,4,9.2
+T629,S35,South America,Oncology,2023-09-29,1,258,3,12.9
+T635,S32,Europe,Neurology,2024-03-07,14,353,2,10.1
+T640,S41,North America,Cardiology,2023-09-12,17,280,4,5.9
+T641,S17,Asia,Neurology,2024-04-19,18,487,2,10.7
+T641,S48,Asia,Neurology,2023-06-27,15,376,0,6.9
+T643,S13,South America,Cardiology,2024-02-10,19,231,1,4.9
+T643,S28,Asia,Infectious Disease,2023-08-10,13,377,3,7.0
+T645,S36,Europe,Cardiology,2023-09-03,10,425,3,4.7
+T646,S47,Europe,Infectious Disease,2023-04-17,15,256,3,12.5
+T649,S22,Europe,Cardiology,2023-07-06,19,339,2,9.2
+T649,S43,North America,Infectious Disease,2023-03-04,1,210,0,4.9
+T649,S9,South America,Neurology,2023-12-05,4,425,1,8.9
+T650,S16,Asia,Infectious Disease,2024-03-31,3,221,3,4.2
+T651,S9,North America,Neurology,2023-05-29,13,370,4,9.1
+T652,S23,North America,Cardiology,2023-10-29,14,432,4,10.8
+T652,S32,Asia,Infectious Disease,2023-09-17,3,385,1,11.4
+T652,S7,Asia,Neurology,2023-08-08,8,440,1,9.5
+T653,S31,Europe,Infectious Disease,2023-12-23,11,220,3,4.7
+T655,S20,South America,Neurology,2024-01-31,3,316,1,8.9
+T656,S32,North America,Cardiology,2024-04-13,11,254,2,11.0
+T658,S3,South America,Cardiology,2023-01-30,3,345,0,6.5
+T658,S50,Asia,Infectious Disease,2023-01-13,15,213,2,4.2
+T662,S17,North America,Oncology,2023-09-09,1,236,1,3.8
+T663,S49,North America,Oncology,2023-12-19,6,226,4,11.8
+T665,S11,South America,Cardiology,2023-03-08,16,494,3,5.9
+T666,S32,North America,Cardiology,2024-05-03,11,358,4,10.3
+T666,S43,Asia,Cardiology,2023-06-29,15,341,3,4.0
+T667,S14,South America,Oncology,2023-10-08,5,206,1,11.0
+T667,S45,North America,Neurology,2024-04-23,1,349,3,3.1
+T669,S17,North America,Neurology,2024-01-20,14,245,4,4.8
+T670,S17,South America,Infectious Disease,2023-04-26,3,399,0,10.2
+T674,S36,Asia,Oncology,2023-05-28,2,492,0,5.2
+T674,S8,South America,Cardiology,2023-01-25,17,308,4,8.1
+T676,S38,Europe,Oncology,2024-03-28,7,206,4,9.0
+T678,S27,North America,Infectious Disease,2024-03-06,1,315,3,6.1
+T680,S22,North America,Oncology,2023-05-13,9,206,0,6.3
+T680,S39,Europe,Oncology,2023-08-26,13,336,2,8.3
+T683,S23,Europe,Oncology,2024-02-25,1,291,1,10.0
+T684,S25,Europe,Cardiology,2023-11-01,19,387,1,8.0
+T690,S27,North America,Neurology,2023-11-02,7,362,4,8.3
+T691,S13,Europe,Cardiology,2023-03-15,19,445,2,7.2
+T692,S28,Europe,Oncology,2024-02-27,19,360,0,10.4
+T693,S50,South America,Oncology,2024-01-29,10,365,1,12.4
+T697,S1,South America,Oncology,2024-03-05,18,276,4,12.2
+T697,S44,Asia,Oncology,2023-06-03,15,409,1,11.6
+T698,S43,Asia,Neurology,2023-06-01,7,214,2,5.1
+T698,S44,South America,Neurology,2024-02-06,2,476,1,6.9
+T702,S27,Europe,Neurology,2023-10-10,14,434,0,5.8
+T702,S46,Europe,Infectious Disease,2023-10-07,5,387,0,5.9
+T703,S10,Europe,Oncology,2023-02-03,17,233,2,12.2
+T704,S41,South America,Cardiology,2023-01-15,10,239,1,8.0
+T708,S43,Asia,Infectious Disease,2024-02-28,19,401,1,6.6
+T709,S50,North America,Cardiology,2024-02-18,7,287,2,11.2
+T710,S29,North America,Cardiology,2023-06-21,4,384,2,9.5
+T710,S33,Europe,Oncology,2023-06-25,13,465,0,3.0
+T713,S12,South America,Oncology,2023-08-12,5,344,3,3.3
+T716,S36,Europe,Cardiology,2023-01-23,17,353,1,7.1
+T718,S27,South America,Neurology,2023-02-26,8,491,2,6.9
+T719,S45,North America,Cardiology,2024-05-07,12,419,2,3.9
+T721,S50,Asia,Cardiology,2023-09-14,11,239,0,13.0
+T723,S10,Asia,Neurology,2023-08-02,17,246,2,11.6
+T723,S39,South America,Cardiology,2023-04-14,16,300,0,10.1
+T726,S32,South America,Infectious Disease,2024-04-16,5,420,4,6.1
+T733,S3,Europe,Cardiology,2023-03-12,14,254,3,6.2
+T734,S5,North America,Infectious Disease,2024-03-01,13,201,4,3.8
+T736,S47,Europe,Neurology,2024-03-27,18,450,3,12.5
+T740,S45,Europe,Neurology,2023-07-28,2,458,2,14.0
+T742,S38,South America,Cardiology,2023-06-16,17,426,4,14.0
+T743,S25,Europe,Infectious Disease,2023-03-11,5,297,0,13.6
+T746,S27,North America,Neurology,2023-10-15,8,359,4,13.7
+T749,S2,North America,Neurology,2024-05-13,12,304,2,12.4
+T750,S28,Europe,Infectious Disease,2023-04-15,11,243,2,6.1
+T750,S33,South America,Oncology,2023-04-01,5,260,0,4.4
+T754,S17,Asia,Infectious Disease,2023-01-01,17,479,4,3.2
+T754,S26,Asia,Cardiology,2023-07-31,15,460,0,7.6
+T755,S37,Europe,Cardiology,2023-04-24,4,414,1,11.0
+T756,S44,Asia,Cardiology,2023-07-10,6,397,3,6.0
+T758,S20,South America,Cardiology,2023-05-21,8,213,1,3.1
+T760,S42,South America,Oncology,2024-03-19,7,272,4,10.3
+T761,S9,Asia,Infectious Disease,2023-11-23,5,484,0,5.3
+T763,S3,Europe,Neurology,2023-04-12,11,211,1,5.2
+T765,S10,Europe,Cardiology,2023-01-28,2,492,3,13.5
+T765,S18,Asia,Neurology,2023-09-26,12,367,3,8.9
+T767,S6,Asia,Oncology,2023-12-22,14,291,0,8.9
+T769,S23,South America,Infectious Disease,2024-04-18,16,382,3,4.2
+T769,S30,Europe,Neurology,2023-11-22,10,374,4,8.7
+T771,S47,North America,Infectious Disease,2023-05-18,17,422,0,11.4
+T773,S22,North America,Cardiology,2024-03-04,19,432,0,5.5
+T774,S28,South America,Oncology,2023-11-12,15,418,3,8.6
+T775,S31,Asia,Cardiology,2023-09-07,8,375,3,10.2
+T777,S15,Asia,Cardiology,2023-03-20,18,438,0,10.1
+T777,S50,South America,Oncology,2024-01-21,4,214,1,3.1
+T779,S36,South America,Neurology,2024-04-25,16,258,4,6.3
+T783,S18,North America,Neurology,2024-04-21,10,281,0,4.1
+T785,S25,North America,Oncology,2023-10-26,1,245,0,12.5
+T785,S41,South America,Oncology,2024-03-11,2,289,4,5.3
+T786,S17,South America,Infectious Disease,2023-04-08,2,428,2,9.7
+T787,S16,South America,Neurology,2023-09-25,2,346,4,4.5
+T787,S34,North America,Neurology,2024-03-18,8,461,3,11.7
+T789,S11,Europe,Neurology,2023-11-21,2,391,3,11.3
+T791,S44,North America,Cardiology,2024-02-20,9,275,2,9.8
+T792,S1,Asia,Oncology,2023-01-11,19,314,4,13.6
+T796,S21,Europe,Infectious Disease,2023-06-19,17,444,1,10.9
+T796,S33,Europe,Infectious Disease,2023-07-02,8,492,2,10.1
+T798,S40,North America,Cardiology,2023-07-05,12,272,0,9.2
+T799,S17,Asia,Oncology,2023-04-11,13,301,0,4.3
+T801,S46,Europe,Neurology,2023-04-28,19,288,4,9.0
+T803,S29,South America,Neurology,2024-05-12,2,295,1,13.9
+T804,S13,Asia,Cardiology,2023-04-25,3,397,4,11.5
+T806,S18,North America,Oncology,2023-09-20,12,239,4,3.7
+T813,S14,Europe,Cardiology,2024-01-17,1,398,4,4.8
+T814,S14,Asia,Cardiology,2023-02-11,10,486,0,9.8
+T818,S35,South America,Cardiology,2023-01-29,9,274,4,11.7
+T818,S38,North America,Cardiology,2023-04-10,2,371,1,5.6
+T820,S21,South America,Infectious Disease,2024-04-14,16,437,0,6.4
+T821,S23,Europe,Cardiology,2023-03-17,6,488,3,4.3
+T824,S30,North America,Infectious Disease,2023-10-14,18,222,0,8.1
+T830,S5,Asia,Oncology,2023-09-22,14,488,0,3.4
+T833,S30,South America,Cardiology,2024-03-12,17,373,4,3.4
+T833,S45,Europe,Infectious Disease,2023-01-27,1,414,0,12.8
+T834,S42,North America,Neurology,2024-05-09,5,351,4,11.7
+T835,S21,Asia,Cardiology,2023-05-15,15,375,2,10.6
+T835,S24,Asia,Oncology,2024-01-22,1,352,2,9.2
+T836,S50,Asia,Cardiology,2023-07-20,11,271,3,7.8
+T838,S43,Asia,Neurology,2023-07-03,8,352,1,3.7
+T839,S31,North America,Cardiology,2023-07-18,16,459,4,11.7
+T840,S49,Europe,Oncology,2023-10-31,8,422,2,3.9
+T845,S26,North America,Oncology,2023-11-27,13,426,4,5.6
+T846,S21,South America,Neurology,2023-04-18,16,211,3,12.3
+T846,S26,South America,Cardiology,2023-11-19,1,409,2,4.8
+T847,S16,Europe,Cardiology,2023-09-19,5,239,0,11.5
+T847,S22,Asia,Neurology,2023-03-02,18,466,3,10.3
+T848,S30,South America,Infectious Disease,2024-01-18,14,380,1,12.7
+T849,S29,Europe,Infectious Disease,2023-08-29,1,369,4,11.0
+T853,S11,Asia,Neurology,2024-01-30,9,413,3,12.0
+T854,S18,Asia,Neurology,2023-01-09,6,423,2,13.7
+T858,S22,Asia,Cardiology,2023-01-12,5,408,3,8.4
+T859,S17,Asia,Neurology,2023-01-04,13,357,1,4.5
+T860,S27,South America,Neurology,2024-05-02,5,412,1,12.4
+T862,S19,Asia,Oncology,2023-05-27,14,330,4,11.8
+T864,S27,Asia,Infectious Disease,2023-05-31,19,238,0,9.8
+T865,S38,Europe,Neurology,2024-02-02,6,263,2,6.5
+T868,S6,Asia,Oncology,2023-07-07,10,386,4,9.6
+T869,S50,Europe,Neurology,2024-03-23,19,463,4,9.2
+T871,S4,South America,Neurology,2023-12-27,18,456,2,12.4
+T873,S1,North America,Infectious Disease,2023-06-11,19,446,2,7.0
+T873,S41,North America,Neurology,2023-09-18,17,255,1,7.9
+T877,S24,North America,Oncology,2023-02-08,5,286,2,10.3
+T878,S28,Asia,Infectious Disease,2023-09-02,5,460,1,11.4
+T880,S27,North America,Neurology,2023-07-23,19,442,3,7.8
+T880,S49,North America,Neurology,2023-08-06,15,298,4,7.2
+T881,S50,Asia,Neurology,2023-02-17,1,436,2,10.5
+T884,S29,North America,Infectious Disease,2023-09-04,12,323,3,9.7
+T886,S34,South America,Neurology,2023-05-01,18,258,1,3.5
+T887,S16,Europe,Cardiology,2023-07-09,5,260,1,11.9
+T891,S43,Asia,Cardiology,2023-03-22,18,426,3,3.5
+T894,S35,North America,Cardiology,2023-05-02,10,225,2,4.8
+T897,S50,Asia,Cardiology,2023-08-09,19,260,4,5.0
+T902,S45,North America,Neurology,2024-01-19,5,223,0,7.7
+T902,S9,South America,Cardiology,2024-01-12,19,207,1,13.6
+T903,S31,North America,Cardiology,2024-01-13,14,278,4,7.6
+T903,S48,South America,Cardiology,2023-11-05,6,423,2,12.3
+T911,S42,Asia,Oncology,2023-06-18,12,228,3,7.9
+T919,S37,South America,Infectious Disease,2023-11-29,4,228,2,13.8
+T924,S43,Europe,Oncology,2023-05-07,12,398,1,8.6
+T925,S3,Asia,Cardiology,2023-02-09,5,316,4,12.8
+T926,S12,Asia,Neurology,2023-02-28,2,228,0,6.8
+T926,S14,Asia,Oncology,2024-04-17,14,318,0,12.6
+T926,S30,South America,Oncology,2023-08-20,1,267,1,7.7
+T926,S39,South America,Infectious Disease,2023-11-07,7,421,2,8.1
+T927,S49,Asia,Cardiology,2023-12-16,10,374,3,11.7
+T928,S9,North America,Cardiology,2023-02-05,5,364,0,12.9
+T935,S47,South America,Cardiology,2023-08-31,18,239,1,7.8
+T936,S39,South America,Neurology,2024-04-22,7,410,3,5.7
+T941,S48,North America,Oncology,2023-05-05,5,465,1,12.0
+T949,S7,South America,Infectious Disease,2023-03-10,15,426,0,3.9
+T951,S8,Europe,Infectious Disease,2023-08-19,15,288,1,5.9
+T953,S2,North America,Cardiology,2024-04-12,14,346,0,13.6
+T954,S26,South America,Neurology,2023-04-02,4,303,2,6.7
+T956,S2,South America,Infectious Disease,2023-12-24,12,283,0,10.7
+T961,S32,Asia,Infectious Disease,2023-07-30,4,204,3,10.1
+T963,S1,North America,Infectious Disease,2023-04-30,5,342,0,13.3
+T967,S11,Asia,Oncology,2023-02-24,8,392,4,13.5
+T969,S23,North America,Oncology,2023-12-28,1,257,4,13.0
+T971,S16,Asia,Infectious Disease,2024-02-15,11,466,3,4.6
+T973,S46,South America,Infectious Disease,2024-02-09,12,365,1,6.7
+T973,S6,South America,Infectious Disease,2024-05-14,3,449,4,8.7
+T975,S22,South America,Cardiology,2023-03-25,2,353,0,6.2
+T976,S18,North America,Cardiology,2023-12-18,6,221,4,10.0
+T980,S50,North America,Oncology,2023-10-20,19,405,2,5.5
+T981,S19,South America,Cardiology,2023-06-13,5,340,2,4.6
+T981,S6,North America,Neurology,2023-06-30,2,357,1,9.5
+T982,S25,South America,Infectious Disease,2023-12-17,8,283,4,9.4
+T982,S31,Europe,Infectious Disease,2023-03-13,2,310,3,11.5
+T982,S39,North America,Cardiology,2024-02-21,17,245,1,6.9
+T982,S43,Asia,Neurology,2023-11-30,13,232,4,11.5
+T984,S44,North America,Neurology,2023-11-18,5,319,0,5.8
+T985,S49,Asia,Infectious Disease,2024-01-04,16,473,0,10.2
+T987,S5,Asia,Infectious Disease,2023-03-27,1,400,4,9.6
+T990,S3,South America,Neurology,2023-02-06,6,352,3,8.1
+T991,S46,South America,Neurology,2023-07-27,6,440,4,11.1
+T993,S18,Asia,Cardiology,2023-09-13,9,313,3,5.7
+T995,S30,Asia,Cardiology,2023-12-13,11,274,3,5.2
+T996,S40,Asia,Infectious Disease,2023-07-19,4,258,3,8.7
+T997,S40,North America,Oncology,2023-05-14,15,336,0,9.2
+T999,S16,North America,Neurology,2023-08-18,12,319,3,13.3
+T999,S34,North America,Neurology,2024-04-27,4,401,3,6.3
+T999,S36,Europe,Neurology,2023-08-25,4,228,0,8.0

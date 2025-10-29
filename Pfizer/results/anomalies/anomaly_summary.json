@@ -1,0 +1,12 @@
+{
+  "site_anomalies": 5,
+  "biomarker_anomalies": 0,
+  "ae_anomalies": 15,
+  "sites_flagged": [
+    "S21",
+    "S31",
+    "S38",
+    "S43",
+    "S45"
+  ]
+}

@@ -1,0 +1,6 @@
+domain,n_rows,required_vars_present,required_vars_missing,keys,duplicate_count,high_missing_cols
+DM,300.0,"['STUDYID', 'USUBJID', 'AGE', 'SEX', 'ARM']",[],,,
+AE,400.0,"['STUDYID', 'USUBJID', 'AETERM', 'AESTDTC']",[],,,
+LB,600.0,"['STUDYID', 'USUBJID', 'LBTEST', 'LBORRES']",[],,,
+DM,,,,['USUBJID'],0.0,
+DM,,,,,,{}

@@ -1,0 +1,601 @@
+USUBJID,TRTAN,LBTEST,LBORRES,BASE,CHG,LBDTC
+9424737df83b,Low Dose,biomarker_A,54.08,54.08,0.0,2020-01-01
+1c053ae82492,Low Dose,biomarker_A,54.53,54.53,0.0,2020-01-01
+5b4fb1a37971,Placebo,biomarker_A,36.0,36.0,0.0,2020-01-01
+73c0b937190d,High Dose,biomarker_A,52.07,52.07,0.0,2020-01-01
+e71b3fa696ff,High Dose,biomarker_A,64.17,64.17,0.0,2020-01-01
+fbf441b3fa88,Low Dose,biomarker_A,56.81,56.81,0.0,2020-01-01
+c42e38c0ecef,High Dose,biomarker_A,51.54,51.54,0.0,2020-01-01
+3e1020df3da7,Low Dose,biomarker_A,67.12,67.12,0.0,2020-01-01
+a666d6488f59,Placebo,biomarker_A,48.15,48.15,0.0,2020-01-01
+ac1d3835ff32,Low Dose,biomarker_A,43.8,43.8,0.0,2020-01-01
+16ab697679fd,Placebo,biomarker_A,51.54,51.54,0.0,2020-01-01
+48d4ee55e97f,Low Dose,biomarker_A,57.66,57.66,0.0,2020-01-01
+a0cf0ae21189,High Dose,biomarker_A,32.82,32.82,0.0,2020-01-01
+a87652ecd505,High Dose,biomarker_A,52.85,52.85,0.0,2020-01-01
+77b5518d895a,Low Dose,biomarker_A,58.1,58.1,0.0,2020-01-01
+3487e2246cd0,High Dose,biomarker_A,47.3,47.3,0.0,2020-01-01
+9b98c7ece7e5,High Dose,biomarker_A,61.07,61.07,0.0,2020-01-01
+5a6a06961dac,High Dose,biomarker_A,56.41,56.41,0.0,2020-01-01
+01141ce74e46,Placebo,biomarker_A,71.41,71.41,0.0,2020-01-01
+f053dd8c73d0,High Dose,biomarker_A,42.49,42.49,0.0,2020-01-01
+87a49f80fd71,Placebo,biomarker_A,58.31,58.31,0.0,2020-01-01
+e1d9990a2056,Low Dose,biomarker_A,39.83,39.83,0.0,2020-01-01
+bbb08078d34f,High Dose,biomarker_A,33.85,33.85,0.0,2020-01-01
+d3130c001e28,High Dose,biomarker_A,29.64,29.64,0.0,2020-01-01
+7d6014336c13,High Dose,biomarker_A,55.38,55.38,0.0,2020-01-01
+0af6e4eb6e69,Low Dose,biomarker_A,51.84,51.84,0.0,2020-01-01
+6b90dca30277,Placebo,biomarker_A,45.21,45.21,0.0,2020-01-01
+08f7bef2b4ca,Placebo,biomarker_A,32.26,32.26,0.0,2020-01-01
+accede6e5619,High Dose,biomarker_A,43.1,43.1,0.0,2020-01-01
+9b24e13a062c,Low Dose,biomarker_A,50.04,50.04,0.0,2020-01-01
+118a02fb257e,Low Dose,biomarker_A,57.93,57.93,0.0,2020-01-01
+ff575b98110c,Low Dose,biomarker_A,49.83,49.83,0.0,2020-01-01
+6c95e3a3e5d0,Low Dose,biomarker_A,52.52,52.52,0.0,2020-01-01
+f3c87f5c9b90,Low Dose,biomarker_A,46.24,46.24,0.0,2020-01-01
+fb116987488d,Placebo,biomarker_A,67.49,67.49,0.0,2020-01-01
+140da61c329b,Placebo,biomarker_A,39.82,39.82,0.0,2020-01-01
+9df50648fe65,Placebo,biomarker_A,43.01,43.01,0.0,2020-01-01
+15384a9d338b,High Dose,biomarker_A,45.08,45.08,0.0,2020-01-01
+ecb8185f55ea,Low Dose,biomarker_A,55.43,55.43,0.0,2020-01-01
+deed07b93f1a,High Dose,biomarker_A,39.61,39.61,0.0,2020-01-01
+3f9c001db4f2,Low Dose,biomarker_A,51.36,51.36,0.0,2020-01-01
+9a213efbb52c,Placebo,biomarker_A,51.65,51.65,0.0,2020-01-01
+8242b1854daf,High Dose,biomarker_A,43.06,43.06,0.0,2020-01-01
+1fb08e169a39,Placebo,biomarker_A,53.3,53.3,0.0,2020-01-01
+4a6a51da8123,Low Dose,biomarker_A,39.92,39.92,0.0,2020-01-01
+0062f9261d14,Low Dose,biomarker_A,38.83,38.83,0.0,2020-01-01
+a58724a75b06,Low Dose,biomarker_A,51.0,51.0,0.0,2020-01-01
+d656a09ad9c8,Placebo,biomarker_A,33.4,33.4,0.0,2020-01-01
+57e862add48e,Low Dose,biomarker_A,28.55,28.55,0.0,2020-01-01
+43be7765a181,Placebo,biomarker_A,55.33,55.33,0.0,2020-01-01
+9a799bd451e2,High Dose,biomarker_A,60.49,60.49,0.0,2020-01-01
+1169d56826da,Low Dose,biomarker_A,45.33,45.33,0.0,2020-01-01
+3f394f086a1e,Low Dose,biomarker_A,43.32,43.32,0.0,2020-01-01
+d58ce36b74f7,Low Dose,biomarker_A,60.06,60.06,0.0,2020-01-01
+dd948978d744,High Dose,biomarker_A,38.54,38.54,0.0,2020-01-01
+7defad699f6f,Low Dose,biomarker_A,36.37,36.37,0.0,2020-01-01
+8b3701d8cf70,Placebo,biomarker_A,57.08,57.08,0.0,2020-01-01
+93c4fb99ee2a,Placebo,biomarker_A,50.09,50.09,0.0,2020-01-01
+1645a2c63381,Low Dose,biomarker_A,60.65,60.65,0.0,2020-01-01
+746b39ade3b3,Low Dose,biomarker_A,28.6,28.6,0.0,2020-01-01
+00f4b80f57cf,High Dose,biomarker_A,35.99,35.99,0.0,2020-01-01
+27c65f6f76a7,High Dose,biomarker_A,50.14,50.14,0.0,2020-01-01
+aa42f999685c,High Dose,biomarker_A,54.18,54.18,0.0,2020-01-01
+0aedea996df5,Low Dose,biomarker_A,58.47,58.47,0.0,2020-01-01
+fe68e3693d3f,High Dose,biomarker_A,51.75,51.75,0.0,2020-01-01
+9f2243a0030c,High Dose,biomarker_A,51.65,51.65,0.0,2020-01-01
+7170242c4ad5,Placebo,biomarker_A,46.11,46.11,0.0,2020-01-01
+f180976e5864,High Dose,biomarker_A,65.91,65.91,0.0,2020-01-01
+61964d948c1b,Placebo,biomarker_A,38.97,38.97,0.0,2020-01-01
+c107e6477e7a,Placebo,biomarker_A,53.59,53.59,0.0,2020-01-01
+79bf6023bc63,High Dose,biomarker_A,40.12,40.12,0.0,2020-01-01
+0f1c9b4cb7c1,Placebo,biomarker_A,55.35,55.35,0.0,2020-01-01
+baff88d9f07c,Low Dose,biomarker_A,39.63,39.63,0.0,2020-01-01
+d572e72d0a74,Low Dose,biomarker_A,57.44,57.44,0.0,2020-01-01
+5ba6a06554e9,High Dose,biomarker_A,51.12,51.12,0.0,2020-01-01
+c25af65883a9,Low Dose,biomarker_A,67.45,67.45,0.0,2020-01-01
+562f767303a1,Placebo,biomarker_A,47.19,47.19,0.0,2020-01-01
+4528a6168af4,Low Dose,biomarker_A,54.25,54.25,0.0,2020-01-01
+a0fc72f12253,High Dose,biomarker_A,42.2,42.2,0.0,2020-01-01
+cbc68ff364a5,High Dose,biomarker_A,47.12,47.12,0.0,2020-01-01
+dc128f8e5e7e,Placebo,biomarker_A,51.06,51.06,0.0,2020-01-01
+e69482ace88b,High Dose,biomarker_A,34.73,34.73,0.0,2020-01-01
+d3007204b838,Low Dose,biomarker_A,35.82,35.82,0.0,2020-01-01
+bd0797432f16,High Dose,biomarker_A,56.0,56.0,0.0,2020-01-01
+fd305fdf0631,Placebo,biomarker_A,48.54,48.54,0.0,2020-01-01
+e8009a1296c8,High Dose,biomarker_A,44.07,44.07,0.0,2020-01-01
+10f11f25359f,Low Dose,biomarker_A,42.63,42.63,0.0,2020-01-01
+64c36c7fd656,Placebo,biomarker_A,43.02,43.02,0.0,2020-01-01
+4161f630c586,Low Dose,biomarker_A,51.13,51.13,0.0,2020-01-01
+5bbd6c6b7ca9,Placebo,biomarker_A,54.45,54.45,0.0,2020-01-01
+ba2d06bade5d,High Dose,biomarker_A,29.08,29.08,0.0,2020-01-01
+f379d38145de,Placebo,biomarker_A,64.13,64.13,0.0,2020-01-01
+780d1ef11ca9,Placebo,biomarker_A,63.42,63.42,0.0,2020-01-01
+d7ff4a3eac63,High Dose,biomarker_A,26.69,26.69,0.0,2020-01-01
+bedde984ea9d,Low Dose,biomarker_A,60.86,60.86,0.0,2020-01-01
+661a2176b3c2,High Dose,biomarker_A,60.55,60.55,0.0,2020-01-01
+a1fb87960646,Placebo,biomarker_A,50.0,50.0,0.0,2020-01-01
+966e65de18bc,High Dose,biomarker_A,37.03,37.03,0.0,2020-01-01
+549157e82357,Placebo,biomarker_A,60.15,60.15,0.0,2020-01-01
+15cbbc7c2d30,High Dose,biomarker_A,47.59,47.59,0.0,2020-01-01
+23fdc4fdc984,High Dose,biomarker_A,55.49,55.49,0.0,2020-01-01
+97eb8c3a9067,Low Dose,biomarker_A,72.19,72.19,0.0,2020-01-01
+980d9538a06f,Placebo,biomarker_A,52.52,52.52,0.0,2020-01-01
+3ff4e82b0a7b,Low Dose,biomarker_A,40.83,40.83,0.0,2020-01-01
+5754c863a2d9,Placebo,biomarker_A,46.64,46.64,0.0,2020-01-01
+9f6051160082,High Dose,biomarker_A,42.11,42.11,0.0,2020-01-01
+d0a3a1b4beca,Placebo,biomarker_A,54.33,54.33,0.0,2020-01-01
+bdefbf8f5bb7,Low Dose,biomarker_A,41.94,41.94,0.0,2020-01-01
+7ea0d3ec7582,Low Dose,biomarker_A,45.27,45.27,0.0,2020-01-01
+1af4bcac9b65,Low Dose,biomarker_A,37.16,37.16,0.0,2020-01-01
+e636d6ea989b,Placebo,biomarker_A,48.68,48.68,0.0,2020-01-01
+3baf71c2a8db,Low Dose,biomarker_A,51.77,51.77,0.0,2020-01-01
+6ec02b487704,Low Dose,biomarker_A,23.15,23.15,0.0,2020-01-01
+6772128a091e,Low Dose,biomarker_A,52.6,52.6,0.0,2020-01-01
+f83605856b72,High Dose,biomarker_A,49.54,49.54,0.0,2020-01-01
+dda35f48e46e,High Dose,biomarker_A,42.35,42.35,0.0,2020-01-01
+63e436613729,Placebo,biomarker_A,70.29,70.29,0.0,2020-01-01
+2658609e8182,Placebo,biomarker_A,59.58,59.58,0.0,2020-01-01
+5662e0a33519,Low Dose,biomarker_A,39.04,39.04,0.0,2020-01-01
+a2c6306cf8c8,High Dose,biomarker_A,58.38,58.38,0.0,2020-01-01
+a9a4c9c59f7f,Low Dose,biomarker_A,62.44,62.44,0.0,2020-01-01
+f362050e57b2,Low Dose,biomarker_A,51.32,51.32,0.0,2020-01-01
+9f44f5f18a6d,High Dose,biomarker_A,53.61,53.61,0.0,2020-01-01
+8f1a27f1d5e9,High Dose,biomarker_A,53.38,53.38,0.0,2020-01-01
+4be1cbdbd0ae,High Dose,biomarker_A,29.14,29.14,0.0,2020-01-01
+2438f257882b,Placebo,biomarker_A,48.13,48.13,0.0,2020-01-01
+debcc1c2ef89,Placebo,biomarker_A,47.61,47.61,0.0,2020-01-01
+1e96ceb4145c,Low Dose,biomarker_A,64.3,64.3,0.0,2020-01-01
+9756edda26ac,Placebo,biomarker_A,53.34,53.34,0.0,2020-01-01
+615c3a8198ea,High Dose,biomarker_A,47.02,47.02,0.0,2020-01-01
+c2483c9acabb,High Dose,biomarker_A,49.1,49.1,0.0,2020-01-01
+77aedd7eb555,Placebo,biomarker_A,60.23,60.23,0.0,2020-01-01
+f72f6f5d4288,Low Dose,biomarker_A,48.15,48.15,0.0,2020-01-01
+fd32d3caa8c2,Low Dose,biomarker_A,43.02,43.02,0.0,2020-01-01
+2d6aba259e1b,Placebo,biomarker_A,47.24,47.24,0.0,2020-01-01
+9ff3f917a908,Low Dose,biomarker_A,59.41,59.41,0.0,2020-01-01
+48206822977f,Low Dose,biomarker_A,54.96,54.96,0.0,2020-01-01
+6c755902750f,Low Dose,biomarker_A,50.44,50.44,0.0,2020-01-01
+e208fddcd381,High Dose,biomarker_A,51.92,51.92,0.0,2020-01-01
+2b030f53c902,High Dose,biomarker_A,44.4,44.4,0.0,2020-01-01
+aabb06872f13,Placebo,biomarker_A,48.06,48.06,0.0,2020-01-01
+ae14d8f554f2,High Dose,biomarker_A,43.37,43.37,0.0,2020-01-01
+0caefb303083,Low Dose,biomarker_A,47.05,47.05,0.0,2020-01-01
+105a5eb64f19,High Dose,biomarker_A,63.46,63.46,0.0,2020-01-01
+5ae480b571f4,Placebo,biomarker_A,39.22,39.22,0.0,2020-01-01
+0dd9f226a19a,High Dose,biomarker_A,43.11,43.11,0.0,2020-01-01
+6ba633874046,Low Dose,biomarker_A,37.46,37.46,0.0,2020-01-01
+785206fba010,Low Dose,biomarker_A,35.29,35.29,0.0,2020-01-01
+692e79ed24ac,Placebo,biomarker_A,48.13,48.13,0.0,2020-01-01
+d1d83c1b507f,High Dose,biomarker_A,43.82,43.82,0.0,2020-01-01
+bb352a66e00c,High Dose,biomarker_A,67.62,67.62,0.0,2020-01-01
+97fde6386ae5,High Dose,biomarker_A,47.17,47.17,0.0,2020-01-01
+d9c4a3b4b9d7,Low Dose,biomarker_A,62.89,62.89,0.0,2020-01-01
+fd01c3321d1f,Placebo,biomarker_A,59.68,59.68,0.0,2020-01-01
+9f5200fd4755,High Dose,biomarker_A,47.91,47.91,0.0,2020-01-01
+b4d5d86c4b5e,Low Dose,biomarker_A,71.1,71.1,0.0,2020-01-01
+63e900f94a0d,Low Dose,biomarker_A,52.69,52.69,0.0,2020-01-01
+2b4f11467ef7,Low Dose,biomarker_A,65.13,65.13,0.0,2020-01-01
+fb2fb7d1b05d,High Dose,biomarker_A,63.97,63.97,0.0,2020-01-01
+81716de0bc6c,High Dose,biomarker_A,54.15,54.15,0.0,2020-01-01
+479af9e60ce7,High Dose,biomarker_A,57.51,57.51,0.0,2020-01-01
+fc8eeb26b3f9,High Dose,biomarker_A,56.24,56.24,0.0,2020-01-01
+820def0e0159,High Dose,biomarker_A,38.56,38.56,0.0,2020-01-01
+2405148ded0e,High Dose,biomarker_A,50.57,50.57,0.0,2020-01-01
+f9613e6cb122,High Dose,biomarker_A,60.74,60.74,0.0,2020-01-01
+2cdf7b7271c2,High Dose,biomarker_A,65.26,65.26,0.0,2020-01-01
+10560583cb02,High Dose,biomarker_A,42.79,42.79,0.0,2020-01-01
+397227805017,Low Dose,biomarker_A,55.29,55.29,0.0,2020-01-01
+363d1ba5951e,High Dose,biomarker_A,51.51,51.51,0.0,2020-01-01
+c7c5ed5fbf9e,Placebo,biomarker_A,48.82,48.82,0.0,2020-01-01
+475ac799c92d,Low Dose,biomarker_A,53.56,53.56,0.0,2020-01-01
+f054baebf0c8,High Dose,biomarker_A,52.18,52.18,0.0,2020-01-01
+f21038bb0688,Placebo,biomarker_A,55.41,55.41,0.0,2020-01-01
+c5a8c55a0041,High Dose,biomarker_A,64.42,64.42,0.0,2020-01-01
+fdbfee1dbf8e,Placebo,biomarker_A,57.84,57.84,0.0,2020-01-01
+b0cffdfd9667,Placebo,biomarker_A,53.11,53.11,0.0,2020-01-01
+61feb5d5aa8d,Placebo,biomarker_A,68.65,68.65,0.0,2020-01-01
+532730e0f4de,Placebo,biomarker_A,61.1,61.1,0.0,2020-01-01
+658121aee82f,Low Dose,biomarker_A,49.08,49.08,0.0,2020-01-01
+6611e35050b8,Low Dose,biomarker_A,37.83,37.83,0.0,2020-01-01
+4357565031b8,Placebo,biomarker_A,40.12,40.12,0.0,2020-01-01
+5e11b5790084,High Dose,biomarker_A,59.33,59.33,0.0,2020-01-01
+e5fe210fc8e9,Placebo,biomarker_A,43.7,43.7,0.0,2020-01-01
+14ec08aa98d8,Low Dose,biomarker_A,39.92,39.92,0.0,2020-01-01
+292444a26e2d,High Dose,biomarker_A,42.42,42.42,0.0,2020-01-01
+310e0468d6cb,Low Dose,biomarker_A,43.13,43.13,0.0,2020-01-01
+6efc59f167a1,Low Dose,biomarker_A,58.51,58.51,0.0,2020-01-01
+88398c768077,High Dose,biomarker_A,48.43,48.43,0.0,2020-01-01
+a9cb9c516da9,Placebo,biomarker_A,36.28,36.28,0.0,2020-01-01
+af136d3dd3ae,Placebo,biomarker_A,50.31,50.31,0.0,2020-01-01
+59e6bd429f2e,Placebo,biomarker_A,52.22,52.22,0.0,2020-01-01
+052f37143e1c,Placebo,biomarker_A,45.21,45.21,0.0,2020-01-01
+f07533c99238,High Dose,biomarker_A,61.56,61.56,0.0,2020-01-01
+f90c424bd16d,High Dose,biomarker_A,45.79,45.79,0.0,2020-01-01
+bd30b983a518,High Dose,biomarker_A,61.08,61.08,0.0,2020-01-01
+e9937cdc1523,Low Dose,biomarker_A,55.97,55.97,0.0,2020-01-01
+f5d439e95c79,High Dose,biomarker_A,59.27,59.27,0.0,2020-01-01
+6ed9149c0343,Placebo,biomarker_A,39.01,39.01,0.0,2020-01-01
+f27cc89b0b04,Low Dose,biomarker_A,50.98,50.98,0.0,2020-01-01
+f37a71710876,Placebo,biomarker_A,49.47,49.47,0.0,2020-01-01
+8b4840cecafe,Placebo,biomarker_A,35.78,35.78,0.0,2020-01-01
+85aa8eb6fcd4,High Dose,biomarker_A,61.05,61.05,0.0,2020-01-01
+58bb6a59baba,High Dose,biomarker_A,41.83,41.83,0.0,2020-01-01
+38c1f20cb7df,Placebo,biomarker_A,43.9,43.9,0.0,2020-01-01
+26e91fea1ba1,Placebo,biomarker_A,39.87,39.87,0.0,2020-01-01
+613b04f33d1c,Low Dose,biomarker_A,57.01,57.01,0.0,2020-01-01
+4977f09f5ec8,High Dose,biomarker_A,34.74,34.74,0.0,2020-01-01
+5ef5445820d6,Low Dose,biomarker_A,56.18,56.18,0.0,2020-01-01
+5db0c68b8e9a,Low Dose,biomarker_A,60.45,60.45,0.0,2020-01-01
+994d9a3301e3,Low Dose,biomarker_A,55.37,55.37,0.0,2020-01-01
+47e785001c76,Placebo,biomarker_A,57.13,57.13,0.0,2020-01-01
+85b1470b015c,Low Dose,biomarker_A,57.6,57.6,0.0,2020-01-01
+f2e51a1fc585,Low Dose,biomarker_A,40.51,40.51,0.0,2020-01-01
+d4fc77f9c03d,Placebo,biomarker_A,64.35,64.35,0.0,2020-01-01
+ecac05f73c67,High Dose,biomarker_A,45.4,45.4,0.0,2020-01-01
+27fe2b939226,High Dose,biomarker_A,49.34,49.34,0.0,2020-01-01
+4003cfd52745,Low Dose,biomarker_A,46.67,46.67,0.0,2020-01-01
+0e62d2b6bf7c,Placebo,biomarker_A,54.92,54.92,0.0,2020-01-01
+36c2e827208e,High Dose,biomarker_A,44.62,44.62,0.0,2020-01-01
+e07f52d5b0f4,Low Dose,biomarker_A,50.67,50.67,0.0,2020-01-01
+3a2e9a2b8b6c,Low Dose,biomarker_A,37.65,37.65,0.0,2020-01-01
+917fe9f840f0,Placebo,biomarker_A,61.65,61.65,0.0,2020-01-01
+74a557865fcf,Low Dose,biomarker_A,56.71,56.71,0.0,2020-01-01
+41cb1110f2a9,High Dose,biomarker_A,47.08,47.08,0.0,2020-01-01
+ba1ab5e84c8d,Placebo,biomarker_A,45.31,45.31,0.0,2020-01-01
+b7fe2a7e7104,High Dose,biomarker_A,56.45,56.45,0.0,2020-01-01
+54219045a970,High Dose,biomarker_A,42.93,42.93,0.0,2020-01-01
+22a3dbc4da5c,High Dose,biomarker_A,51.25,51.25,0.0,2020-01-01
+e0bf883c253b,Low Dose,biomarker_A,61.61,61.61,0.0,2020-01-01
+df9256d89d91,Low Dose,biomarker_A,41.89,41.89,0.0,2020-01-01
+820fefac01d7,High Dose,biomarker_A,53.69,53.69,0.0,2020-01-01
+de41d9e55223,High Dose,biomarker_A,53.16,53.16,0.0,2020-01-01
+943dbe38b276,Placebo,biomarker_A,49.03,49.03,0.0,2020-01-01
+1f4c45f0d13f,Placebo,biomarker_A,44.96,44.96,0.0,2020-01-01
+901a976cc36d,Low Dose,biomarker_A,62.15,62.15,0.0,2020-01-01
+203804d1c864,Low Dose,biomarker_A,44.02,44.02,0.0,2020-01-01
+8f2842f6979a,Placebo,biomarker_A,31.88,31.88,0.0,2020-01-01
+dc99a8d690c6,High Dose,biomarker_A,56.41,56.41,0.0,2020-01-01
+0e7df98bebd6,Low Dose,biomarker_A,37.99,37.99,0.0,2020-01-01
+96970d033f52,High Dose,biomarker_A,56.92,56.92,0.0,2020-01-01
+ee81391af2b3,Placebo,biomarker_A,63.35,63.35,0.0,2020-01-01
+766bc44a7f36,Low Dose,biomarker_A,56.3,56.3,0.0,2020-01-01
+b006ebc4b925,Low Dose,biomarker_A,60.71,60.71,0.0,2020-01-01
+13a883a33506,Placebo,biomarker_A,70.2,70.2,0.0,2020-01-01
+f13a66be2acd,Low Dose,biomarker_A,59.67,59.67,0.0,2020-01-01
+8d8f4e1cd4f4,Placebo,biomarker_A,53.31,53.31,0.0,2020-01-01
+8c445a6764d8,Low Dose,biomarker_A,66.34,66.34,0.0,2020-01-01
+50d6e498ef7b,Placebo,biomarker_A,67.55,67.55,0.0,2020-01-01
+f3fc03ebe2c9,Low Dose,biomarker_A,67.69,67.69,0.0,2020-01-01
+2ce65a34f141,High Dose,biomarker_A,45.08,45.08,0.0,2020-01-01
+a72521bc69e1,High Dose,biomarker_A,36.46,36.46,0.0,2020-01-01
+472b9f110281,High Dose,biomarker_A,44.47,44.47,0.0,2020-01-01
+a1b9a6c31746,Low Dose,biomarker_A,57.04,57.04,0.0,2020-01-01
+b59e2ca3ec82,Low Dose,biomarker_A,51.59,51.59,0.0,2020-01-01
+cccc9780b05d,High Dose,biomarker_A,47.94,47.94,0.0,2020-01-01
+f18955c4307d,High Dose,biomarker_A,55.6,55.6,0.0,2020-01-01
+074727e64569,Placebo,biomarker_A,35.29,35.29,0.0,2020-01-01
+012448a93cde,Placebo,biomarker_A,51.41,51.41,0.0,2020-01-01
+8a350662df1e,Placebo,biomarker_A,61.18,61.18,0.0,2020-01-01
+66e128b2f894,High Dose,biomarker_A,55.49,55.49,0.0,2020-01-01
+2d49ab67a9b8,High Dose,biomarker_A,56.92,56.92,0.0,2020-01-01
+3650bf1ab53c,High Dose,biomarker_A,65.97,65.97,0.0,2020-01-01
+15b3b4641666,Placebo,biomarker_A,49.34,49.34,0.0,2020-01-01
+1af372e0f97e,Low Dose,biomarker_A,43.47,43.47,0.0,2020-01-01
+6ea29f9ec687,High Dose,biomarker_A,61.9,61.9,0.0,2020-01-01
+7bf4eb28c3b2,Low Dose,biomarker_A,61.71,61.71,0.0,2020-01-01
+8cf7cdc5e6b4,Low Dose,biomarker_A,55.58,55.58,0.0,2020-01-01
+e3acda3e3445,Low Dose,biomarker_A,48.4,48.4,0.0,2020-01-01
+06a8ee27ca51,Placebo,biomarker_A,50.01,50.01,0.0,2020-01-01
+86e8d514ef28,Low Dose,biomarker_A,37.23,37.23,0.0,2020-01-01
+5c49b45e532c,High Dose,biomarker_A,61.13,61.13,0.0,2020-01-01
+10c3b50c4ae1,Placebo,biomarker_A,60.78,60.78,0.0,2020-01-01
+ff13f0835cc8,High Dose,biomarker_A,36.88,36.88,0.0,2020-01-01
+139862e47748,High Dose,biomarker_A,58.68,58.68,0.0,2020-01-01
+1ae84301b4e1,Placebo,biomarker_A,54.04,54.04,0.0,2020-01-01
+7b8a19a259cd,High Dose,biomarker_A,39.78,39.78,0.0,2020-01-01
+fbee81e47448,High Dose,biomarker_A,37.94,37.94,0.0,2020-01-01
+bc5798f6bf87,Placebo,biomarker_A,53.73,53.73,0.0,2020-01-01
+8a063809f787,High Dose,biomarker_A,46.02,46.02,0.0,2020-01-01
+f9581b9a1fec,Low Dose,biomarker_A,68.2,68.2,0.0,2020-01-01
+1190dddaba10,High Dose,biomarker_A,59.53,59.53,0.0,2020-01-01
+749be946cf2f,Low Dose,biomarker_A,54.74,54.74,0.0,2020-01-01
+1d96db817c32,High Dose,biomarker_A,55.23,55.23,0.0,2020-01-01
+d753f5f132b0,Placebo,biomarker_A,63.31,63.31,0.0,2020-01-01
+d1a332b29c43,Placebo,biomarker_A,58.47,58.47,0.0,2020-01-01
+c0be43a18d1d,High Dose,biomarker_A,55.0,55.0,0.0,2020-01-01
+3dde1b034c6f,Placebo,biomarker_A,40.2,40.2,0.0,2020-01-01
+1d9e40804ea9,High Dose,biomarker_A,80.62,80.62,0.0,2020-01-01
+6830d654d6fa,Placebo,biomarker_A,38.97,38.97,0.0,2020-01-01
+07bbf1293443,Low Dose,biomarker_A,46.87,46.87,0.0,2020-01-01
+d9510837cc44,High Dose,biomarker_A,33.45,33.45,0.0,2020-01-01
+93a7d2560917,Low Dose,biomarker_A,55.39,55.39,0.0,2020-01-01
+0fb220e01a4e,Low Dose,biomarker_A,51.51,51.51,0.0,2020-01-01
+fa907f6625ae,High Dose,biomarker_A,57.65,57.65,0.0,2020-01-01
+375e5e64d632,Low Dose,biomarker_A,32.61,32.61,0.0,2020-01-01
+eebae22adf38,High Dose,biomarker_A,61.13,61.13,0.0,2020-01-01
+f6df4830a144,Low Dose,biomarker_A,41.93,41.93,0.0,2020-01-01
+f11d9ba544af,High Dose,biomarker_A,48.51,48.51,0.0,2020-01-01
+e46490b9b240,High Dose,biomarker_A,59.32,59.32,0.0,2020-01-01
+c10d58190214,Placebo,biomarker_A,52.61,52.61,0.0,2020-01-01
+9424737df83b,Low Dose,biomarker_B,106.64,106.64,0.0,2020-01-01
+1c053ae82492,Low Dose,biomarker_B,115.98,115.98,0.0,2020-01-01
+5b4fb1a37971,Placebo,biomarker_B,108.58,108.58,0.0,2020-01-01
+73c0b937190d,High Dose,biomarker_B,93.18,93.18,0.0,2020-01-01
+e71b3fa696ff,High Dose,biomarker_B,96.67,96.67,0.0,2020-01-01
+fbf441b3fa88,Low Dose,biomarker_B,104.24,104.24,0.0,2020-01-01
+c42e38c0ecef,High Dose,biomarker_B,82.09,82.09,0.0,2020-01-01
+3e1020df3da7,Low Dose,biomarker_B,119.92,119.92,0.0,2020-01-01
+a666d6488f59,Placebo,biomarker_B,105.77,105.77,0.0,2020-01-01
+ac1d3835ff32,Low Dose,biomarker_B,101.5,101.5,0.0,2020-01-01
+16ab697679fd,Placebo,biomarker_B,123.85,123.85,0.0,2020-01-01
+48d4ee55e97f,Low Dose,biomarker_B,97.6,97.6,0.0,2020-01-01
+a0cf0ae21189,High Dose,biomarker_B,96.35,96.35,0.0,2020-01-01
+a87652ecd505,High Dose,biomarker_B,90.31,90.31,0.0,2020-01-01
+77b5518d895a,Low Dose,biomarker_B,106.86,106.86,0.0,2020-01-01
+3487e2246cd0,High Dose,biomarker_B,106.17,106.17,0.0,2020-01-01
+9b98c7ece7e5,High Dose,biomarker_B,86.67,86.67,0.0,2020-01-01
+5a6a06961dac,High Dose,biomarker_B,96.45,96.45,0.0,2020-01-01
+01141ce74e46,Placebo,biomarker_B,86.81,86.81,0.0,2020-01-01
+f053dd8c73d0,High Dose,biomarker_B,85.9,85.9,0.0,2020-01-01
+87a49f80fd71,Placebo,biomarker_B,65.4,65.4,0.0,2020-01-01
+e1d9990a2056,Low Dose,biomarker_B,95.38,95.38,0.0,2020-01-01
+bbb08078d34f,High Dose,biomarker_B,65.96,65.96,0.0,2020-01-01
+d3130c001e28,High Dose,biomarker_B,90.74,90.74,0.0,2020-01-01
+7d6014336c13,High Dose,biomarker_B,87.75,87.75,0.0,2020-01-01
+0af6e4eb6e69,Low Dose,biomarker_B,121.04,121.04,0.0,2020-01-01
+6b90dca30277,Placebo,biomarker_B,79.7,79.7,0.0,2020-01-01
+08f7bef2b4ca,Placebo,biomarker_B,84.78,84.78,0.0,2020-01-01
+accede6e5619,High Dose,biomarker_B,92.37,92.37,0.0,2020-01-01
+9b24e13a062c,Low Dose,biomarker_B,88.4,88.4,0.0,2020-01-01
+118a02fb257e,Low Dose,biomarker_B,127.39,127.39,0.0,2020-01-01
+ff575b98110c,Low Dose,biomarker_B,77.23,77.23,0.0,2020-01-01
+6c95e3a3e5d0,Low Dose,biomarker_B,92.41,92.41,0.0,2020-01-01
+f3c87f5c9b90,Low Dose,biomarker_B,106.64,106.64,0.0,2020-01-01
+fb116987488d,Placebo,biomarker_B,117.62,117.62,0.0,2020-01-01
+140da61c329b,Placebo,biomarker_B,92.4,92.4,0.0,2020-01-01
+9df50648fe65,Placebo,biomarker_B,61.64,61.64,0.0,2020-01-01
+15384a9d338b,High Dose,biomarker_B,97.0,97.0,0.0,2020-01-01
+ecb8185f55ea,Low Dose,biomarker_B,127.04,127.04,0.0,2020-01-01
+deed07b93f1a,High Dose,biomarker_B,105.64,105.64,0.0,2020-01-01
+3f9c001db4f2,Low Dose,biomarker_B,104.73,104.73,0.0,2020-01-01
+9a213efbb52c,Placebo,biomarker_B,78.74,78.74,0.0,2020-01-01
+8242b1854daf,High Dose,biomarker_B,76.69,76.69,0.0,2020-01-01
+1fb08e169a39,Placebo,biomarker_B,100.36,100.36,0.0,2020-01-01
+4a6a51da8123,Low Dose,biomarker_B,71.47,71.47,0.0,2020-01-01
+0062f9261d14,Low Dose,biomarker_B,115.63,115.63,0.0,2020-01-01
+a58724a75b06,Low Dose,biomarker_B,83.07,83.07,0.0,2020-01-01
+d656a09ad9c8,Placebo,biomarker_B,99.51,99.51,0.0,2020-01-01
+57e862add48e,Low Dose,biomarker_B,62.28,62.28,0.0,2020-01-01
+43be7765a181,Placebo,biomarker_B,92.12,92.12,0.0,2020-01-01
+9a799bd451e2,High Dose,biomarker_B,76.28,76.28,0.0,2020-01-01
+1169d56826da,Low Dose,biomarker_B,53.56,53.56,0.0,2020-01-01
+3f394f086a1e,Low Dose,biomarker_B,110.84,110.84,0.0,2020-01-01
+d58ce36b74f7,Low Dose,biomarker_B,132.82,132.82,0.0,2020-01-01
+dd948978d744,High Dose,biomarker_B,122.59,122.59,0.0,2020-01-01
+7defad699f6f,Low Dose,biomarker_B,113.63,113.63,0.0,2020-01-01
+8b3701d8cf70,Placebo,biomarker_B,91.72,91.72,0.0,2020-01-01
+93c4fb99ee2a,Placebo,biomarker_B,116.12,116.12,0.0,2020-01-01
+1645a2c63381,Low Dose,biomarker_B,124.48,124.48,0.0,2020-01-01
+746b39ade3b3,Low Dose,biomarker_B,102.74,102.74,0.0,2020-01-01
+00f4b80f57cf,High Dose,biomarker_B,76.31,76.31,0.0,2020-01-01
+27c65f6f76a7,High Dose,biomarker_B,90.01,90.01,0.0,2020-01-01
+aa42f999685c,High Dose,biomarker_B,134.05,134.05,0.0,2020-01-01
+0aedea996df5,Low Dose,biomarker_B,98.51,98.51,0.0,2020-01-01
+fe68e3693d3f,High Dose,biomarker_B,33.5,33.5,0.0,2020-01-01
+9f2243a0030c,High Dose,biomarker_B,70.62,70.62,0.0,2020-01-01
+7170242c4ad5,Placebo,biomarker_B,91.51,91.51,0.0,2020-01-01
+f180976e5864,High Dose,biomarker_B,120.72,120.72,0.0,2020-01-01
+61964d948c1b,Placebo,biomarker_B,94.54,94.54,0.0,2020-01-01
+c107e6477e7a,Placebo,biomarker_B,121.09,121.09,0.0,2020-01-01
+79bf6023bc63,High Dose,biomarker_B,89.48,89.48,0.0,2020-01-01
+0f1c9b4cb7c1,Placebo,biomarker_B,60.71,60.71,0.0,2020-01-01
+baff88d9f07c,Low Dose,biomarker_B,90.17,90.17,0.0,2020-01-01
+d572e72d0a74,Low Dose,biomarker_B,106.9,106.9,0.0,2020-01-01
+5ba6a06554e9,High Dose,biomarker_B,105.24,105.24,0.0,2020-01-01
+c25af65883a9,Low Dose,biomarker_B,74.9,74.9,0.0,2020-01-01
+562f767303a1,Placebo,biomarker_B,92.98,92.98,0.0,2020-01-01
+4528a6168af4,Low Dose,biomarker_B,153.69,153.69,0.0,2020-01-01
+a0fc72f12253,High Dose,biomarker_B,75.33,75.33,0.0,2020-01-01
+cbc68ff364a5,High Dose,biomarker_B,113.21,113.21,0.0,2020-01-01
+dc128f8e5e7e,Placebo,biomarker_B,58.07,58.07,0.0,2020-01-01
+e69482ace88b,High Dose,biomarker_B,117.28,117.28,0.0,2020-01-01
+d3007204b838,Low Dose,biomarker_B,82.15,82.15,0.0,2020-01-01
+bd0797432f16,High Dose,biomarker_B,108.04,108.04,0.0,2020-01-01
+fd305fdf0631,Placebo,biomarker_B,74.17,74.17,0.0,2020-01-01
+e8009a1296c8,High Dose,biomarker_B,105.82,105.82,0.0,2020-01-01
+10f11f25359f,Low Dose,biomarker_B,81.83,81.83,0.0,2020-01-01
+64c36c7fd656,Placebo,biomarker_B,85.7,85.7,0.0,2020-01-01
+4161f630c586,Low Dose,biomarker_B,108.84,108.84,0.0,2020-01-01
+5bbd6c6b7ca9,Placebo,biomarker_B,91.39,91.39,0.0,2020-01-01
+ba2d06bade5d,High Dose,biomarker_B,107.61,107.61,0.0,2020-01-01
+f379d38145de,Placebo,biomarker_B,96.18,96.18,0.0,2020-01-01
+780d1ef11ca9,Placebo,biomarker_B,101.35,101.35,0.0,2020-01-01
+d7ff4a3eac63,High Dose,biomarker_B,108.9,108.9,0.0,2020-01-01
+bedde984ea9d,Low Dose,biomarker_B,93.0,93.0,0.0,2020-01-01
+661a2176b3c2,High Dose,biomarker_B,80.08,80.08,0.0,2020-01-01
+a1fb87960646,Placebo,biomarker_B,89.35,89.35,0.0,2020-01-01
+966e65de18bc,High Dose,biomarker_B,123.9,123.9,0.0,2020-01-01
+549157e82357,Placebo,biomarker_B,102.32,102.32,0.0,2020-01-01
+15cbbc7c2d30,High Dose,biomarker_B,83.1,83.1,0.0,2020-01-01
+23fdc4fdc984,High Dose,biomarker_B,108.03,108.03,0.0,2020-01-01
+97eb8c3a9067,Low Dose,biomarker_B,109.37,109.37,0.0,2020-01-01
+980d9538a06f,Placebo,biomarker_B,110.4,110.4,0.0,2020-01-01
+3ff4e82b0a7b,Low Dose,biomarker_B,80.44,80.44,0.0,2020-01-01
+5754c863a2d9,Placebo,biomarker_B,86.35,86.35,0.0,2020-01-01
+9f6051160082,High Dose,biomarker_B,86.46,86.46,0.0,2020-01-01
+d0a3a1b4beca,Placebo,biomarker_B,92.79,92.79,0.0,2020-01-01
+bdefbf8f5bb7,Low Dose,biomarker_B,110.78,110.78,0.0,2020-01-01
+7ea0d3ec7582,Low Dose,biomarker_B,105.92,105.92,0.0,2020-01-01
+1af4bcac9b65,Low Dose,biomarker_B,107.5,107.5,0.0,2020-01-01
+e636d6ea989b,Placebo,biomarker_B,127.08,127.08,0.0,2020-01-01
+3baf71c2a8db,Low Dose,biomarker_B,113.78,113.78,0.0,2020-01-01
+6ec02b487704,Low Dose,biomarker_B,97.16,97.16,0.0,2020-01-01
+6772128a091e,Low Dose,biomarker_B,76.32,76.32,0.0,2020-01-01
+f83605856b72,High Dose,biomarker_B,85.71,85.71,0.0,2020-01-01
+dda35f48e46e,High Dose,biomarker_B,94.77,94.77,0.0,2020-01-01
+63e436613729,Placebo,biomarker_B,116.58,116.58,0.0,2020-01-01
+2658609e8182,Placebo,biomarker_B,99.45,99.45,0.0,2020-01-01
+5662e0a33519,Low Dose,biomarker_B,86.88,86.88,0.0,2020-01-01
+a2c6306cf8c8,High Dose,biomarker_B,85.34,85.34,0.0,2020-01-01
+a9a4c9c59f7f,Low Dose,biomarker_B,98.61,98.61,0.0,2020-01-01
+f362050e57b2,Low Dose,biomarker_B,117.8,117.8,0.0,2020-01-01
+9f44f5f18a6d,High Dose,biomarker_B,131.82,131.82,0.0,2020-01-01
+8f1a27f1d5e9,High Dose,biomarker_B,95.88,95.88,0.0,2020-01-01
+4be1cbdbd0ae,High Dose,biomarker_B,99.11,99.11,0.0,2020-01-01
+2438f257882b,Placebo,biomarker_B,75.72,75.72,0.0,2020-01-01
+debcc1c2ef89,Placebo,biomarker_B,138.78,138.78,0.0,2020-01-01
+1e96ceb4145c,Low Dose,biomarker_B,71.98,71.98,0.0,2020-01-01
+9756edda26ac,Placebo,biomarker_B,123.43,123.43,0.0,2020-01-01
+615c3a8198ea,High Dose,biomarker_B,92.69,92.69,0.0,2020-01-01
+c2483c9acabb,High Dose,biomarker_B,88.01,88.01,0.0,2020-01-01
+77aedd7eb555,Placebo,biomarker_B,77.8,77.8,0.0,2020-01-01
+f72f6f5d4288,Low Dose,biomarker_B,148.2,148.2,0.0,2020-01-01
+fd32d3caa8c2,Low Dose,biomarker_B,104.43,104.43,0.0,2020-01-01
+2d6aba259e1b,Placebo,biomarker_B,100.43,100.43,0.0,2020-01-01
+9ff3f917a908,Low Dose,biomarker_B,117.73,117.73,0.0,2020-01-01
+48206822977f,Low Dose,biomarker_B,86.98,86.98,0.0,2020-01-01
+6c755902750f,Low Dose,biomarker_B,100.04,100.04,0.0,2020-01-01
+e208fddcd381,High Dose,biomarker_B,101.13,101.13,0.0,2020-01-01
+2b030f53c902,High Dose,biomarker_B,89.76,89.76,0.0,2020-01-01
+aabb06872f13,Placebo,biomarker_B,123.99,123.99,0.0,2020-01-01
+ae14d8f554f2,High Dose,biomarker_B,95.63,95.63,0.0,2020-01-01
+0caefb303083,Low Dose,biomarker_B,68.94,68.94,0.0,2020-01-01
+105a5eb64f19,High Dose,biomarker_B,93.97,93.97,0.0,2020-01-01
+5ae480b571f4,Placebo,biomarker_B,104.98,104.98,0.0,2020-01-01
+0dd9f226a19a,High Dose,biomarker_B,82.13,82.13,0.0,2020-01-01
+6ba633874046,Low Dose,biomarker_B,83.71,83.71,0.0,2020-01-01
+785206fba010,Low Dose,biomarker_B,89.07,89.07,0.0,2020-01-01
+692e79ed24ac,Placebo,biomarker_B,124.42,124.42,0.0,2020-01-01
+d1d83c1b507f,High Dose,biomarker_B,90.26,90.26,0.0,2020-01-01
+bb352a66e00c,High Dose,biomarker_B,128.58,128.58,0.0,2020-01-01
+97fde6386ae5,High Dose,biomarker_B,87.7,87.7,0.0,2020-01-01
+d9c4a3b4b9d7,Low Dose,biomarker_B,106.5,106.5,0.0,2020-01-01
+fd01c3321d1f,Placebo,biomarker_B,91.08,91.08,0.0,2020-01-01
+9f5200fd4755,High Dose,biomarker_B,115.08,115.08,0.0,2020-01-01
+b4d5d86c4b5e,Low Dose,biomarker_B,77.63,77.63,0.0,2020-01-01
+63e900f94a0d,Low Dose,biomarker_B,114.86,114.86,0.0,2020-01-01
+2b4f11467ef7,Low Dose,biomarker_B,102.28,102.28,0.0,2020-01-01
+fb2fb7d1b05d,High Dose,biomarker_B,87.2,87.2,0.0,2020-01-01
+81716de0bc6c,High Dose,biomarker_B,96.68,96.68,0.0,2020-01-01
+479af9e60ce7,High Dose,biomarker_B,130.68,130.68,0.0,2020-01-01
+fc8eeb26b3f9,High Dose,biomarker_B,102.76,102.76,0.0,2020-01-01
+820def0e0159,High Dose,biomarker_B,85.95,85.95,0.0,2020-01-01
+2405148ded0e,High Dose,biomarker_B,75.91,75.91,0.0,2020-01-01
+f9613e6cb122,High Dose,biomarker_B,110.11,110.11,0.0,2020-01-01
+2cdf7b7271c2,High Dose,biomarker_B,103.92,103.92,0.0,2020-01-01
+10560583cb02,High Dose,biomarker_B,113.9,113.9,0.0,2020-01-01
+397227805017,Low Dose,biomarker_B,70.76,70.76,0.0,2020-01-01
+363d1ba5951e,High Dose,biomarker_B,76.55,76.55,0.0,2020-01-01
+c7c5ed5fbf9e,Placebo,biomarker_B,122.94,122.94,0.0,2020-01-01
+475ac799c92d,Low Dose,biomarker_B,106.63,106.63,0.0,2020-01-01
+f054baebf0c8,High Dose,biomarker_B,110.67,110.67,0.0,2020-01-01
+f21038bb0688,Placebo,biomarker_B,80.75,80.75,0.0,2020-01-01
+c5a8c55a0041,High Dose,biomarker_B,80.38,80.38,0.0,2020-01-01
+fdbfee1dbf8e,Placebo,biomarker_B,119.83,119.83,0.0,2020-01-01
+b0cffdfd9667,Placebo,biomarker_B,120.77,120.77,0.0,2020-01-01
+61feb5d5aa8d,Placebo,biomarker_B,78.23,78.23,0.0,2020-01-01
+532730e0f4de,Placebo,biomarker_B,74.41,74.41,0.0,2020-01-01
+658121aee82f,Low Dose,biomarker_B,97.83,97.83,0.0,2020-01-01
+6611e35050b8,Low Dose,biomarker_B,84.01,84.01,0.0,2020-01-01
+4357565031b8,Placebo,biomarker_B,83.6,83.6,0.0,2020-01-01
+5e11b5790084,High Dose,biomarker_B,74.97,74.97,0.0,2020-01-01
+e5fe210fc8e9,Placebo,biomarker_B,90.63,90.63,0.0,2020-01-01
+14ec08aa98d8,Low Dose,biomarker_B,76.91,76.91,0.0,2020-01-01
+292444a26e2d,High Dose,biomarker_B,78.09,78.09,0.0,2020-01-01
+310e0468d6cb,Low Dose,biomarker_B,105.97,105.97,0.0,2020-01-01
+6efc59f167a1,Low Dose,biomarker_B,98.9,98.9,0.0,2020-01-01
+88398c768077,High Dose,biomarker_B,109.7,109.7,0.0,2020-01-01
+a9cb9c516da9,Placebo,biomarker_B,67.02,67.02,0.0,2020-01-01
+af136d3dd3ae,Placebo,biomarker_B,100.2,100.2,0.0,2020-01-01
+59e6bd429f2e,Placebo,biomarker_B,141.51,141.51,0.0,2020-01-01
+052f37143e1c,Placebo,biomarker_B,92.55,92.55,0.0,2020-01-01
+f07533c99238,High Dose,biomarker_B,116.49,116.49,0.0,2020-01-01
+f90c424bd16d,High Dose,biomarker_B,116.32,116.32,0.0,2020-01-01
+bd30b983a518,High Dose,biomarker_B,117.3,117.3,0.0,2020-01-01
+e9937cdc1523,Low Dose,biomarker_B,103.33,103.33,0.0,2020-01-01
+f5d439e95c79,High Dose,biomarker_B,111.32,111.32,0.0,2020-01-01
+6ed9149c0343,Placebo,biomarker_B,113.98,113.98,0.0,2020-01-01
+f27cc89b0b04,Low Dose,biomarker_B,112.71,112.71,0.0,2020-01-01
+f37a71710876,Placebo,biomarker_B,77.65,77.65,0.0,2020-01-01
+8b4840cecafe,Placebo,biomarker_B,65.85,65.85,0.0,2020-01-01
+85aa8eb6fcd4,High Dose,biomarker_B,68.93,68.93,0.0,2020-01-01
+58bb6a59baba,High Dose,biomarker_B,94.6,94.6,0.0,2020-01-01
+38c1f20cb7df,Placebo,biomarker_B,111.88,111.88,0.0,2020-01-01
+26e91fea1ba1,Placebo,biomarker_B,77.91,77.91,0.0,2020-01-01
+613b04f33d1c,Low Dose,biomarker_B,118.48,118.48,0.0,2020-01-01
+4977f09f5ec8,High Dose,biomarker_B,89.95,89.95,0.0,2020-01-01
+5ef5445820d6,Low Dose,biomarker_B,90.14,90.14,0.0,2020-01-01
+5db0c68b8e9a,Low Dose,biomarker_B,83.28,83.28,0.0,2020-01-01
+994d9a3301e3,Low Dose,biomarker_B,62.3,62.3,0.0,2020-01-01
+47e785001c76,Placebo,biomarker_B,104.59,104.59,0.0,2020-01-01
+85b1470b015c,Low Dose,biomarker_B,134.25,134.25,0.0,2020-01-01
+f2e51a1fc585,Low Dose,biomarker_B,98.75,98.75,0.0,2020-01-01
+d4fc77f9c03d,Placebo,biomarker_B,62.99,62.99,0.0,2020-01-01
+ecac05f73c67,High Dose,biomarker_B,115.61,115.61,0.0,2020-01-01
+27fe2b939226,High Dose,biomarker_B,67.5,67.5,0.0,2020-01-01
+4003cfd52745,Low Dose,biomarker_B,75.82,75.82,0.0,2020-01-01
+0e62d2b6bf7c,Placebo,biomarker_B,95.23,95.23,0.0,2020-01-01
+36c2e827208e,High Dose,biomarker_B,102.46,102.46,0.0,2020-01-01
+e07f52d5b0f4,Low Dose,biomarker_B,79.83,79.83,0.0,2020-01-01
+3a2e9a2b8b6c,Low Dose,biomarker_B,94.45,94.45,0.0,2020-01-01
+917fe9f840f0,Placebo,biomarker_B,114.3,114.3,0.0,2020-01-01
+74a557865fcf,Low Dose,biomarker_B,117.04,117.04,0.0,2020-01-01
+41cb1110f2a9,High Dose,biomarker_B,125.03,125.03,0.0,2020-01-01
+ba1ab5e84c8d,Placebo,biomarker_B,138.19,138.19,0.0,2020-01-01
+b7fe2a7e7104,High Dose,biomarker_B,116.2,116.2,0.0,2020-01-01
+54219045a970,High Dose,biomarker_B,95.67,95.67,0.0,2020-01-01
+22a3dbc4da5c,High Dose,biomarker_B,117.19,117.19,0.0,2020-01-01
+e0bf883c253b,Low Dose,biomarker_B,109.33,109.33,0.0,2020-01-01
+df9256d89d91,Low Dose,biomarker_B,110.13,110.13,0.0,2020-01-01
+820fefac01d7,High Dose,biomarker_B,103.54,103.54,0.0,2020-01-01
+de41d9e55223,High Dose,biomarker_B,81.76,81.76,0.0,2020-01-01
+943dbe38b276,Placebo,biomarker_B,79.44,79.44,0.0,2020-01-01
+1f4c45f0d13f,Placebo,biomarker_B,98.06,98.06,0.0,2020-01-01
+901a976cc36d,Low Dose,biomarker_B,102.98,102.98,0.0,2020-01-01
+203804d1c864,Low Dose,biomarker_B,86.41,86.41,0.0,2020-01-01
+8f2842f6979a,Placebo,biomarker_B,108.47,108.47,0.0,2020-01-01
+dc99a8d690c6,High Dose,biomarker_B,141.62,141.62,0.0,2020-01-01
+0e7df98bebd6,Low Dose,biomarker_B,65.11,65.11,0.0,2020-01-01
+96970d033f52,High Dose,biomarker_B,111.64,111.64,0.0,2020-01-01
+ee81391af2b3,Placebo,biomarker_B,98.68,98.68,0.0,2020-01-01
+766bc44a7f36,Low Dose,biomarker_B,109.01,109.01,0.0,2020-01-01
+b006ebc4b925,Low Dose,biomarker_B,91.39,91.39,0.0,2020-01-01
+13a883a33506,Placebo,biomarker_B,97.08,97.08,0.0,2020-01-01
+f13a66be2acd,Low Dose,biomarker_B,102.59,102.59,0.0,2020-01-01
+8d8f4e1cd4f4,Placebo,biomarker_B,93.97,93.97,0.0,2020-01-01
+8c445a6764d8,Low Dose,biomarker_B,69.59,69.59,0.0,2020-01-01
+50d6e498ef7b,Placebo,biomarker_B,95.32,95.32,0.0,2020-01-01
+f3fc03ebe2c9,Low Dose,biomarker_B,71.67,71.67,0.0,2020-01-01
+2ce65a34f141,High Dose,biomarker_B,113.06,113.06,0.0,2020-01-01
+a72521bc69e1,High Dose,biomarker_B,62.69,62.69,0.0,2020-01-01
+472b9f110281,High Dose,biomarker_B,120.57,120.57,0.0,2020-01-01
+a1b9a6c31746,Low Dose,biomarker_B,108.59,108.59,0.0,2020-01-01
+b59e2ca3ec82,Low Dose,biomarker_B,108.67,108.67,0.0,2020-01-01
+cccc9780b05d,High Dose,biomarker_B,56.71,56.71,0.0,2020-01-01
+f18955c4307d,High Dose,biomarker_B,93.43,93.43,0.0,2020-01-01
+074727e64569,Placebo,biomarker_B,123.07,123.07,0.0,2020-01-01
+012448a93cde,Placebo,biomarker_B,89.63,89.63,0.0,2020-01-01
+8a350662df1e,Placebo,biomarker_B,78.44,78.44,0.0,2020-01-01
+66e128b2f894,High Dose,biomarker_B,87.27,87.27,0.0,2020-01-01
+2d49ab67a9b8,High Dose,biomarker_B,98.63,98.63,0.0,2020-01-01
+3650bf1ab53c,High Dose,biomarker_B,82.97,82.97,0.0,2020-01-01
+15b3b4641666,Placebo,biomarker_B,124.68,124.68,0.0,2020-01-01
+1af372e0f97e,Low Dose,biomarker_B,98.71,98.71,0.0,2020-01-01
+6ea29f9ec687,High Dose,biomarker_B,88.89,88.89,0.0,2020-01-01
+7bf4eb28c3b2,Low Dose,biomarker_B,73.97,73.97,0.0,2020-01-01
+8cf7cdc5e6b4,Low Dose,biomarker_B,109.69,109.69,0.0,2020-01-01
+e3acda3e3445,Low Dose,biomarker_B,109.23,109.23,0.0,2020-01-01
+06a8ee27ca51,Placebo,biomarker_B,84.16,84.16,0.0,2020-01-01
+86e8d514ef28,Low Dose,biomarker_B,55.27,55.27,0.0,2020-01-01
+5c49b45e532c,High Dose,biomarker_B,108.22,108.22,0.0,2020-01-01
+10c3b50c4ae1,Placebo,biomarker_B,96.26,96.26,0.0,2020-01-01
+ff13f0835cc8,High Dose,biomarker_B,106.72,106.72,0.0,2020-01-01
+139862e47748,High Dose,biomarker_B,139.14,139.14,0.0,2020-01-01
+1ae84301b4e1,Placebo,biomarker_B,99.46,99.46,0.0,2020-01-01
+7b8a19a259cd,High Dose,biomarker_B,89.72,89.72,0.0,2020-01-01
+fbee81e47448,High Dose,biomarker_B,77.05,77.05,0.0,2020-01-01
+bc5798f6bf87,Placebo,biomarker_B,93.75,93.75,0.0,2020-01-01
+8a063809f787,High Dose,biomarker_B,103.21,103.21,0.0,2020-01-01
+f9581b9a1fec,Low Dose,biomarker_B,101.07,101.07,0.0,2020-01-01
+1190dddaba10,High Dose,biomarker_B,134.47,134.47,0.0,2020-01-01
+749be946cf2f,Low Dose,biomarker_B,109.98,109.98,0.0,2020-01-01
+1d96db817c32,High Dose,biomarker_B,97.3,97.3,0.0,2020-01-01
+d753f5f132b0,Placebo,biomarker_B,85.87,85.87,0.0,2020-01-01
+d1a332b29c43,Placebo,biomarker_B,105.33,105.33,0.0,2020-01-01
+c0be43a18d1d,High Dose,biomarker_B,81.86,81.86,0.0,2020-01-01
+3dde1b034c6f,Placebo,biomarker_B,103.6,103.6,0.0,2020-01-01
+1d9e40804ea9,High Dose,biomarker_B,109.75,109.75,0.0,2020-01-01
+6830d654d6fa,Placebo,biomarker_B,95.67,95.67,0.0,2020-01-01
+07bbf1293443,Low Dose,biomarker_B,87.39,87.39,0.0,2020-01-01
+d9510837cc44,High Dose,biomarker_B,56.29,56.29,0.0,2020-01-01
+93a7d2560917,Low Dose,biomarker_B,122.88,122.88,0.0,2020-01-01
+0fb220e01a4e,Low Dose,biomarker_B,108.07,108.07,0.0,2020-01-01
+fa907f6625ae,High Dose,biomarker_B,108.55,108.55,0.0,2020-01-01
+375e5e64d632,Low Dose,biomarker_B,68.77,68.77,0.0,2020-01-01
+eebae22adf38,High Dose,biomarker_B,127.6,127.6,0.0,2020-01-01
+f6df4830a144,Low Dose,biomarker_B,90.7,90.7,0.0,2020-01-01
+f11d9ba544af,High Dose,biomarker_B,94.22,94.22,0.0,2020-01-01
+e46490b9b240,High Dose,biomarker_B,78.61,78.61,0.0,2020-01-01
+c10d58190214,Placebo,biomarker_B,64.26,64.26,0.0,2020-01-01

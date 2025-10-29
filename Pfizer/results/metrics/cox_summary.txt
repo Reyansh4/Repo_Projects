@@ -1,0 +1,39 @@
+                            coef  exp(coef)  se(coef)  coef lower 95%  \
+covariate                                                               
+biomarker_A             0.009820   1.009868  0.014335       -0.018275   
+biomarker_B            -0.012129   0.987944  0.007084       -0.026015   
+response_score         -0.339585   0.712066  0.472241       -1.265161   
+age                     0.008849   1.008889  0.007074       -0.005016   
+gender_Male            -0.017104   0.983041  0.281699       -0.569225   
+treatment_arm_Low Dose  0.549245   1.731944  0.325733       -0.089180   
+treatment_arm_Placebo   0.292148   1.339301  0.367942       -0.429005   
+
+                        coef upper 95%  exp(coef) lower 95%  \
+covariate                                                     
+biomarker_A                   0.037915             0.981891   
+biomarker_B                   0.001756             0.974321   
+response_score                0.585991             0.282194   
+age                           0.022714             0.994997   
+gender_Male                   0.535016             0.565964   
+treatment_arm_Low Dose        1.187670             0.914681   
+treatment_arm_Placebo         1.013300             0.651157   
+
+                        exp(coef) upper 95%  cmp to         z         p  \
+covariate                                                                 
+biomarker_A                        1.038643     0.0  0.685057  0.493308   
+biomarker_B                        1.001757     0.0 -1.712116  0.086875   
+response_score                     1.796771     0.0 -0.719092  0.472084   
+age                                1.022974     0.0  1.250954  0.210951   
+gender_Male                        1.707476     0.0 -0.060719  0.951583   
+treatment_arm_Low Dose             3.279431     0.0  1.686180  0.091761   
+treatment_arm_Placebo              2.754677     0.0  0.794005  0.427193   
+
+                        -log2(p)  
+covariate                         
+biomarker_A             1.019440  
+biomarker_B             3.524910  
+response_score          1.082883  
+age                     2.245018  
+gender_Male             0.071598  
+treatment_arm_Low Dose  3.445974  
+treatment_arm_Placebo   1.227041  

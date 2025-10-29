@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_358fff65157b6624b75ed40b556fff00 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_358fff65157b6624b75ed40b556fff00" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_358fff65157b6624b75ed40b556fff00 = L.map(
+                "map_358fff65157b6624b75ed40b556fff00",
+                {
+                    center: [-6.424620000000002, -1.2809340000000007],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b4bf895f5fabfd13322a00023e071620 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b4bf895f5fabfd13322a00023e071620.addTo(map_358fff65157b6624b75ed40b556fff00);
+        
+    
+            var marker_cluster_333cf83fd0b6202926edd29daf9fde37 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_53a63d5c43c8ff2c6475fdbc0dc7adc3 = L.circleMarker(
+                [-52.9403, -146.3328],
+                {"bubblingMouseEvents": true, "color": "#d02927", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d02927", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_527617eb4b1b7f1b43dcf5b122502bbe = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_568374a73ef47ac7a7d62f883aece22c = $(`<div id="html_568374a73ef47ac7a7d62f883aece22c" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S1<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 95<br/>         <b>Avg/day:</b> 11.88<br/>         <b>Travel hrs:</b> 2.91<br/>         <b>Minority%:</b> 0.41         </div>`)[0];
+                popup_527617eb4b1b7f1b43dcf5b122502bbe.setContent(html_568374a73ef47ac7a7d62f883aece22c);
+            
+        
+
+        circle_marker_53a63d5c43c8ff2c6475fdbc0dc7adc3.bindPopup(popup_527617eb4b1b7f1b43dcf5b122502bbe)
+        ;
+
+        
+    
+    
+            var circle_marker_057e60490c199f25b71ed4632405dd33 = L.circleMarker(
+                [-32.0965, -26.2395],
+                {"bubblingMouseEvents": true, "color": "#fdbd6f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdbd6f", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.705263157894738, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_725be4775dba36daaa8cf04863c46290 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9b939cf4b8735117102619ce96850b4c = $(`<div id="html_9b939cf4b8735117102619ce96850b4c" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S2<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 122<br/>         <b>Avg/day:</b> 8.71<br/>         <b>Travel hrs:</b> 4.71<br/>         <b>Minority%:</b> 0.08         </div>`)[0];
+                popup_725be4775dba36daaa8cf04863c46290.setContent(html_9b939cf4b8735117102619ce96850b4c);
+            
+        
+
+        circle_marker_057e60490c199f25b71ed4632405dd33.bindPopup(popup_725be4775dba36daaa8cf04863c46290)
+        ;
+
+        
+    
+    
+            var circle_marker_898cf720afbbb4ce4592e807e04ac0b2 = L.circleMarker(
+                [-6.2123, -133.6484],
+                {"bubblingMouseEvents": true, "color": "#fca85e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fca85e", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.810526315789474, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_d19dc79a9ef76133063e3349533a2942 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b4c5decf5889f96d5b704cab9bbaf01c = $(`<div id="html_b4c5decf5889f96d5b704cab9bbaf01c" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S3<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 92<br/>         <b>Avg/day:</b> 9.2<br/>         <b>Travel hrs:</b> 4.26<br/>         <b>Minority%:</b> 0.46         </div>`)[0];
+                popup_d19dc79a9ef76133063e3349533a2942.setContent(html_b4c5decf5889f96d5b704cab9bbaf01c);
+            
+        
+
+        circle_marker_898cf720afbbb4ce4592e807e04ac0b2.bindPopup(popup_d19dc79a9ef76133063e3349533a2942)
+        ;
+
+        
+    
+    
+            var circle_marker_d0dc5f0d4857c753ee033974910ce5b9 = L.circleMarker(
+                [79.7753, 161.1445],
+                {"bubblingMouseEvents": true, "color": "#fdb164", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb164", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.842105263157895, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_288c541fcfe9dafc82109ea9912b0e13 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3b5130a68e39365b082816da1ad7ae23 = $(`<div id="html_3b5130a68e39365b082816da1ad7ae23" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S4<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 45<br/>         <b>Avg/day:</b> 9.0<br/>         <b>Travel hrs:</b> 4.29<br/>         <b>Minority%:</b> 0.44         </div>`)[0];
+                popup_288c541fcfe9dafc82109ea9912b0e13.setContent(html_3b5130a68e39365b082816da1ad7ae23);
+            
+        
+
+        circle_marker_d0dc5f0d4857c753ee033974910ce5b9.bindPopup(popup_288c541fcfe9dafc82109ea9912b0e13)
+        ;
+
+        
+    
+    
+            var circle_marker_61c17acd2bc9c1a01a64d36bf547fbd4 = L.circleMarker(
+                [77.7117, -8.9385],
+                {"bubblingMouseEvents": true, "color": "#e24731", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e24731", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.378947368421052, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_1420f5057746b967d86d6cf4e3fa75da = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8a31e88d5fca1202ad678bc0580d86a0 = $(`<div id="html_8a31e88d5fca1202ad678bc0580d86a0" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S5<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 101<br/>         <b>Avg/day:</b> 11.22<br/>         <b>Travel hrs:</b> 1.86<br/>         <b>Minority%:</b> 0.31         </div>`)[0];
+                popup_1420f5057746b967d86d6cf4e3fa75da.setContent(html_8a31e88d5fca1202ad678bc0580d86a0);
+            
+        
+
+        circle_marker_61c17acd2bc9c1a01a64d36bf547fbd4.bindPopup(popup_1420f5057746b967d86d6cf4e3fa75da)
+        ;
+
+        
+    
+    
+            var circle_marker_e1ca9441b7e92c3767196454c7500ad4 = L.circleMarker(
+                [-52.7631, -65.7867],
+                {"bubblingMouseEvents": true, "color": "#fee699", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee699", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.294736842105262, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_38162f3b408e336cf6cdea21e7886373 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb21cb679693287fe66df5cd4bfacda7 = $(`<div id="html_eb21cb679693287fe66df5cd4bfacda7" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S6<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 68<br/>         <b>Avg/day:</b> 7.56<br/>         <b>Travel hrs:</b> 2.43<br/>         <b>Minority%:</b> 0.05         </div>`)[0];
+                popup_38162f3b408e336cf6cdea21e7886373.setContent(html_eb21cb679693287fe66df5cd4bfacda7);
+            
+        
+
+        circle_marker_e1ca9441b7e92c3767196454c7500ad4.bindPopup(popup_38162f3b408e336cf6cdea21e7886373)
+        ;
+
+        
+    
+    
+            var circle_marker_091d68a4c04ac3b7b7d14a19d2fb6391 = L.circleMarker(
+                [-25.5206, 95.8695],
+                {"bubblingMouseEvents": true, "color": "#a50026", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#a50026", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.74736842105263, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_0034baa8641141f762eba2e679db57f4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2a116d0569f9809bcdff7c5db977f627 = $(`<div id="html_2a116d0569f9809bcdff7c5db977f627" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S7<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 91<br/>         <b>Avg/day:</b> 13.0<br/>         <b>Travel hrs:</b> 2.62<br/>         <b>Minority%:</b> 0.17         </div>`)[0];
+                popup_0034baa8641141f762eba2e679db57f4.setContent(html_2a116d0569f9809bcdff7c5db977f627);
+            
+        
+
+        circle_marker_091d68a4c04ac3b7b7d14a19d2fb6391.bindPopup(popup_0034baa8641141f762eba2e679db57f4)
+        ;
+
+        
+    
+    
+            var circle_marker_518af408d3191958cf193dc2323347c9 = L.circleMarker(
+                [-63.1081, -0.7385],
+                {"bubblingMouseEvents": true, "color": "#f46d43", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f46d43", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.242105263157896, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_ad71638ef6f712588d3c30f15d884e04 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_75ba2ee906a579ea64682acdc559219d = $(`<div id="html_75ba2ee906a579ea64682acdc559219d" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S8<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 83<br/>         <b>Avg/day:</b> 10.38<br/>         <b>Travel hrs:</b> 1.21<br/>         <b>Minority%:</b> 0.23         </div>`)[0];
+                popup_ad71638ef6f712588d3c30f15d884e04.setContent(html_75ba2ee906a579ea64682acdc559219d);
+            
+        
+
+        circle_marker_518af408d3191958cf193dc2323347c9.bindPopup(popup_ad71638ef6f712588d3c30f15d884e04)
+        ;
+
+        
+    
+    
+            var circle_marker_866d1fa2971e172e95c1ff4ccfe09eb3 = L.circleMarker(
+                [1.7973, -68.3878],
+                {"bubblingMouseEvents": true, "color": "#fdbb6d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdbb6d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.421052631578947, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_f07d7b8846f30ba30ce7960588179629 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5b546c7e856f58597825c67af066e288 = $(`<div id="html_5b546c7e856f58597825c67af066e288" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S9<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 70<br/>         <b>Avg/day:</b> 8.75<br/>         <b>Travel hrs:</b> 0.64<br/>         <b>Minority%:</b> 0.26         </div>`)[0];
+                popup_f07d7b8846f30ba30ce7960588179629.setContent(html_5b546c7e856f58597825c67af066e288);
+            
+        
+
+        circle_marker_866d1fa2971e172e95c1ff4ccfe09eb3.bindPopup(popup_f07d7b8846f30ba30ce7960588179629)
+        ;
+
+        
+    
+    
+            var circle_marker_0935f95f0aadae6a23a24f3b21856de5 = L.circleMarker(
+                [-7.0951, 112.3084],
+                {"bubblingMouseEvents": true, "color": "#fdbb6d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdbb6d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.989473684210527, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_14cac55de071e68937b9efb39d19744e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_12d532fb0ccaba97179ea5e87cfbc7eb = $(`<div id="html_12d532fb0ccaba97179ea5e87cfbc7eb" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S10<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 79<br/>         <b>Avg/day:</b> 8.78<br/>         <b>Travel hrs:</b> 4.76<br/>         <b>Minority%:</b> 0.18         </div>`)[0];
+                popup_14cac55de071e68937b9efb39d19744e.setContent(html_12d532fb0ccaba97179ea5e87cfbc7eb);
+            
+        
+
+        circle_marker_0935f95f0aadae6a23a24f3b21856de5.bindPopup(popup_14cac55de071e68937b9efb39d19744e)
+        ;
+
+        
+    
+    
+            var circle_marker_7cd0e5c46c408b68421ee574c2137c23 = L.circleMarker(
+                [72.1368, 132.1748],
+                {"bubblingMouseEvents": true, "color": "#fdad60", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdad60", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.610526315789473, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_c8ff863046090d46e7baf815bf2b0a77 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ef07afeb54d9651386a9fea108e3597e = $(`<div id="html_ef07afeb54d9651386a9fea108e3597e" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S11<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 73<br/>         <b>Avg/day:</b> 9.12<br/>         <b>Travel hrs:</b> 1.58<br/>         <b>Minority%:</b> 0.06         </div>`)[0];
+                popup_c8ff863046090d46e7baf815bf2b0a77.setContent(html_ef07afeb54d9651386a9fea108e3597e);
+            
+        
+
+        circle_marker_7cd0e5c46c408b68421ee574c2137c23.bindPopup(popup_c8ff863046090d46e7baf815bf2b0a77)
+        ;
+
+        
+    
+    
+            var circle_marker_42b157eda6931f2c84ac20d726c29059 = L.circleMarker(
+                [77.401, 62.2829],
+                {"bubblingMouseEvents": true, "color": "#f0f9db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f0f9db", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.968421052631578, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_7e0f8f0c1e8ccc8391f810523396d874 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6f2e67d9cd07cb2c7b6ddfad0a8d420a = $(`<div id="html_6f2e67d9cd07cb2c7b6ddfad0a8d420a" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S12<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 47<br/>         <b>Avg/day:</b> 5.88<br/>         <b>Travel hrs:</b> 1.58<br/>         <b>Minority%:</b> 0.32         </div>`)[0];
+                popup_7e0f8f0c1e8ccc8391f810523396d874.setContent(html_6f2e67d9cd07cb2c7b6ddfad0a8d420a);
+            
+        
+
+        circle_marker_42b157eda6931f2c84ac20d726c29059.bindPopup(popup_7e0f8f0c1e8ccc8391f810523396d874)
+        ;
+
+        
+    
+    
+            var circle_marker_3aadb27cdd5c99372c14c8e58e952a92 = L.circleMarker(
+                [-20.9579, -163.0928],
+                {"bubblingMouseEvents": true, "color": "#d62f27", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62f27", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.389473684210527, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_217e678e0ad194ff04319d18e2370ce4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a1b5f567a954c6a443f00a826107b97e = $(`<div id="html_a1b5f567a954c6a443f00a826107b97e" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S13<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 117<br/>         <b>Avg/day:</b> 11.7<br/>         <b>Travel hrs:</b> 0.88<br/>         <b>Minority%:</b> 0.29         </div>`)[0];
+                popup_217e678e0ad194ff04319d18e2370ce4.setContent(html_a1b5f567a954c6a443f00a826107b97e);
+            
+        
+
+        circle_marker_3aadb27cdd5c99372c14c8e58e952a92.bindPopup(popup_217e678e0ad194ff04319d18e2370ce4)
+        ;
+
+        
+    
+    
+            var circle_marker_7f6f0c8bd3f89b30ef224085e706eae9 = L.circleMarker(
+                [-1.4872, 23.8762],
+                {"bubblingMouseEvents": true, "color": "#fee79b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee79b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.789473684210526, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_0276f1fc2921bff1dae51d3b0058ce91 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_925c4fdc664f90476fdb2d7983d7dc02 = $(`<div id="html_925c4fdc664f90476fdb2d7983d7dc02" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S14<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 60<br/>         <b>Avg/day:</b> 7.5<br/>         <b>Travel hrs:</b> 4.68<br/>         <b>Minority%:</b> 0.18         </div>`)[0];
+                popup_0276f1fc2921bff1dae51d3b0058ce91.setContent(html_925c4fdc664f90476fdb2d7983d7dc02);
+            
+        
+
+        circle_marker_7f6f0c8bd3f89b30ef224085e706eae9.bindPopup(popup_0276f1fc2921bff1dae51d3b0058ce91)
+        ;
+
+        
+    
+    
+            var circle_marker_c9e6870e3350c1823310270741658c42 = L.circleMarker(
+                [71.3225, 94.7862],
+                {"bubblingMouseEvents": true, "color": "#b50f26", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b50f26", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.136842105263158, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_ebf9a78515e37f13fe215bda55d4e630 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f2c588846ffbc032fbbe85ba5e968a2e = $(`<div id="html_f2c588846ffbc032fbbe85ba5e968a2e" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S15<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 113<br/>         <b>Avg/day:</b> 12.56<br/>         <b>Travel hrs:</b> 3.11<br/>         <b>Minority%:</b> 0.07         </div>`)[0];
+                popup_ebf9a78515e37f13fe215bda55d4e630.setContent(html_f2c588846ffbc032fbbe85ba5e968a2e);
+            
+        
+
+        circle_marker_c9e6870e3350c1823310270741658c42.bindPopup(popup_ebf9a78515e37f13fe215bda55d4e630)
+        ;
+
+        
+    
+    
+            var circle_marker_3477e56b68bbde848467e27cea59cac7 = L.circleMarker(
+                [55.2074, -130.8589],
+                {"bubblingMouseEvents": true, "color": "#fff3ad", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff3ad", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.51578947368421, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_bf30ac8fc4d73ce3ac28f9bafd010d6b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_82113dbad849d7152c50d676ae988b3f = $(`<div id="html_82113dbad849d7152c50d676ae988b3f" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S16<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 119<br/>         <b>Avg/day:</b> 7.0<br/>         <b>Travel hrs:</b> 3.5<br/>         <b>Minority%:</b> 0.5         </div>`)[0];
+                popup_bf30ac8fc4d73ce3ac28f9bafd010d6b.setContent(html_82113dbad849d7152c50d676ae988b3f);
+            
+        
+
+        circle_marker_3477e56b68bbde848467e27cea59cac7.bindPopup(popup_bf30ac8fc4d73ce3ac28f9bafd010d6b)
+        ;
+
+        
+    
+    
+            var circle_marker_19e2212ddedcc720060a8d82881a6da7 = L.circleMarker(
+                [-89.3419, -97.6785],
+                {"bubblingMouseEvents": true, "color": "#c62027", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c62027", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.399999999999999, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_65535cd58defefb6de252296a4b019f9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d67b3349bdeb862ffe86537054c8927 = $(`<div id="html_2d67b3349bdeb862ffe86537054c8927" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S17<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 133<br/>         <b>Avg/day:</b> 12.09<br/>         <b>Travel hrs:</b> 4.6<br/>         <b>Minority%:</b> 0.27         </div>`)[0];
+                popup_65535cd58defefb6de252296a4b019f9.setContent(html_2d67b3349bdeb862ffe86537054c8927);
+            
+        
+
+        circle_marker_19e2212ddedcc720060a8d82881a6da7.bindPopup(popup_65535cd58defefb6de252296a4b019f9)
+        ;
+
+        
+    
+    
+            var circle_marker_ba98d249fcad87904f10af11bf746834 = L.circleMarker(
+                [-32.3893, 137.6982],
+                {"bubblingMouseEvents": true, "color": "#ef633f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ef633f", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.347368421052632, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_9458a2e568787e6c1f38695f5aa7ff62 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_545f6575c8e1593cc24f8a432cb973c2 = $(`<div id="html_545f6575c8e1593cc24f8a432cb973c2" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S18<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 148<br/>         <b>Avg/day:</b> 10.57<br/>         <b>Travel hrs:</b> 2.06<br/>         <b>Minority%:</b> 0.39         </div>`)[0];
+                popup_9458a2e568787e6c1f38695f5aa7ff62.setContent(html_545f6575c8e1593cc24f8a432cb973c2);
+            
+        
+
+        circle_marker_ba98d249fcad87904f10af11bf746834.bindPopup(popup_9458a2e568787e6c1f38695f5aa7ff62)
+        ;
+
+        
+    
+    
+            var circle_marker_1273a4192314b6466a255d8ac72bc142 = L.circleMarker(
+                [-14.0806, -172.7562],
+                {"bubblingMouseEvents": true, "color": "#ec5c3b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ec5c3b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.715789473684211, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_12a62e87495b951eead26696d5ac0e23 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_db4fde117aae2c42f7d105765303527e = $(`<div id="html_db4fde117aae2c42f7d105765303527e" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S19<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 43<br/>         <b>Avg/day:</b> 10.75<br/>         <b>Travel hrs:</b> 3.3<br/>         <b>Minority%:</b> 0.25         </div>`)[0];
+                popup_12a62e87495b951eead26696d5ac0e23.setContent(html_db4fde117aae2c42f7d105765303527e);
+            
+        
+
+        circle_marker_1273a4192314b6466a255d8ac72bc142.bindPopup(popup_12a62e87495b951eead26696d5ac0e23)
+        ;
+
+        
+    
+    
+            var circle_marker_2940c9bd966f9e78553e8c6c861831dc = L.circleMarker(
+                [-48.6511, 90.9818],
+                {"bubblingMouseEvents": true, "color": "#fedc8c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedc8c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.494736842105263, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_6d4bbdded5a7551feb145eeec5593e29 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ae4610360c3851267ba5c9c1c0a18e83 = $(`<div id="html_ae4610360c3851267ba5c9c1c0a18e83" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S20<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 87<br/>         <b>Avg/day:</b> 7.91<br/>         <b>Travel hrs:</b> 0.67<br/>         <b>Minority%:</b> 0.07         </div>`)[0];
+                popup_6d4bbdded5a7551feb145eeec5593e29.setContent(html_ae4610360c3851267ba5c9c1c0a18e83);
+            
+        
+
+        circle_marker_2940c9bd966f9e78553e8c6c861831dc.bindPopup(popup_6d4bbdded5a7551feb145eeec5593e29)
+        ;
+
+        
+    
+    
+            var circle_marker_54395d1bb830349753b58bf70c0ffdb7 = L.circleMarker(
+                [-54.0771, -9.4416],
+                {"bubblingMouseEvents": true, "color": "#f57245", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f57245", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.505263157894737, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_d1f4d4cd0068462f1eeb81bb543cf5cf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9c49f873f4851b284d96a08c37b4b763 = $(`<div id="html_9c49f873f4851b284d96a08c37b4b763" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S21<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 103<br/>         <b>Avg/day:</b> 10.3<br/>         <b>Travel hrs:</b> 1.34<br/>         <b>Minority%:</b> 0.19         </div>`)[0];
+                popup_d1f4d4cd0068462f1eeb81bb543cf5cf.setContent(html_9c49f873f4851b284d96a08c37b4b763);
+            
+        
+
+        circle_marker_54395d1bb830349753b58bf70c0ffdb7.bindPopup(popup_d1f4d4cd0068462f1eeb81bb543cf5cf)
+        ;
+
+        
+    
+    
+            var circle_marker_9f6987371eb73fb23ee8888cef4d1c09 = L.circleMarker(
+                [-83.1988, -19.162],
+                {"bubblingMouseEvents": true, "color": "#f26841", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f26841", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.589473684210526, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_60a1829306ac1461c0c017880701f159 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_db570f4f6f8d14c1588adf98c8dac2b0 = $(`<div id="html_db570f4f6f8d14c1588adf98c8dac2b0" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S22<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 136<br/>         <b>Avg/day:</b> 10.46<br/>         <b>Travel hrs:</b> 4.24<br/>         <b>Minority%:</b> 0.19         </div>`)[0];
+                popup_60a1829306ac1461c0c017880701f159.setContent(html_db570f4f6f8d14c1588adf98c8dac2b0);
+            
+        
+
+        circle_marker_9f6987371eb73fb23ee8888cef4d1c09.bindPopup(popup_60a1829306ac1461c0c017880701f159)
+        ;
+
+        
+    
+    
+            var circle_marker_819b29b0090124d8e747270afd791ba6 = L.circleMarker(
+                [25.8066, -177.4452],
+                {"bubblingMouseEvents": true, "color": "#e44c34", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e44c34", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.31578947368421, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_b7594ab1b1118f6464ad0e4fa27de60e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e2e5aace7fa3e108c0fa916d6a400899 = $(`<div id="html_e2e5aace7fa3e108c0fa916d6a400899" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S23<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 100<br/>         <b>Avg/day:</b> 11.11<br/>         <b>Travel hrs:</b> 3.95<br/>         <b>Minority%:</b> 0.43         </div>`)[0];
+                popup_b7594ab1b1118f6464ad0e4fa27de60e.setContent(html_e2e5aace7fa3e108c0fa916d6a400899);
+            
+        
+
+        circle_marker_819b29b0090124d8e747270afd791ba6.bindPopup(popup_b7594ab1b1118f6464ad0e4fa27de60e)
+        ;
+
+        
+    
+    
+            var circle_marker_12391cabea5aeb318f4bce8c5f5f880a = L.circleMarker(
+                [-42.7481, 114.9834],
+                {"bubblingMouseEvents": true, "color": "#feeba1", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feeba1", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.778947368421052, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_ace60836a8b3a81a5dfff3fd9435891f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_65d85e24db23e49efa3cc11d293ec940 = $(`<div id="html_65d85e24db23e49efa3cc11d293ec940" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S24<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 44<br/>         <b>Avg/day:</b> 7.33<br/>         <b>Travel hrs:</b> 2.08<br/>         <b>Minority%:</b> 0.34         </div>`)[0];
+                popup_ace60836a8b3a81a5dfff3fd9435891f.setContent(html_65d85e24db23e49efa3cc11d293ec940);
+            
+        
+
+        circle_marker_12391cabea5aeb318f4bce8c5f5f880a.bindPopup(popup_ace60836a8b3a81a5dfff3fd9435891f)
+        ;
+
+        
+    
+    
+            var circle_marker_94217a5bfb4a4801fb6527ebb509addf = L.circleMarker(
+                [-80.5775, -50.463],
+                {"bubblingMouseEvents": true, "color": "#fdb164", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb164", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.389473684210527, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_fafbd64a858bbcedaac8a9a734306ced = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_359a0bcbe63302c820b88b1d035b8eb1 = $(`<div id="html_359a0bcbe63302c820b88b1d035b8eb1" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S25<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 117<br/>         <b>Avg/day:</b> 9.0<br/>         <b>Travel hrs:</b> 2.2<br/>         <b>Minority%:</b> 0.17         </div>`)[0];
+                popup_fafbd64a858bbcedaac8a9a734306ced.setContent(html_359a0bcbe63302c820b88b1d035b8eb1);
+            
+        
+
+        circle_marker_94217a5bfb4a4801fb6527ebb509addf.bindPopup(popup_fafbd64a858bbcedaac8a9a734306ced)
+        ;
+
+        
+    
+    
+            var circle_marker_5d57fafbafa55ca349a6d50dc2979fa9 = L.circleMarker(
+                [-48.4237, 14.6756],
+                {"bubblingMouseEvents": true, "color": "#f26841", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f26841", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.305263157894736, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_45b0e5e3b4768d303c30593f858ef364 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e3a83225d2443453bacae0e84e4572f8 = $(`<div id="html_e3a83225d2443453bacae0e84e4572f8" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S26<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 84<br/>         <b>Avg/day:</b> 10.5<br/>         <b>Travel hrs:</b> 2.9<br/>         <b>Minority%:</b> 0.49         </div>`)[0];
+                popup_45b0e5e3b4768d303c30593f858ef364.setContent(html_e3a83225d2443453bacae0e84e4572f8);
+            
+        
+
+        circle_marker_5d57fafbafa55ca349a6d50dc2979fa9.bindPopup(popup_45b0e5e3b4768d303c30593f858ef364)
+        ;
+
+        
+    
+    
+            var circle_marker_66329b1e0a76c546119413c459bf1a73 = L.circleMarker(
+                [54.3445, 63.8282],
+                {"bubblingMouseEvents": true, "color": "#fca85e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fca85e", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.147368421052631, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_4a5ff378c97eb6dae19d957199e8990b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f22050e00e890cc9b19ac341ac45a603 = $(`<div id="html_f22050e00e890cc9b19ac341ac45a603" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S27<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 129<br/>         <b>Avg/day:</b> 9.21<br/>         <b>Travel hrs:</b> 0.5<br/>         <b>Minority%:</b> 0.19         </div>`)[0];
+                popup_4a5ff378c97eb6dae19d957199e8990b.setContent(html_f22050e00e890cc9b19ac341ac45a603);
+            
+        
+
+        circle_marker_66329b1e0a76c546119413c459bf1a73.bindPopup(popup_4a5ff378c97eb6dae19d957199e8990b)
+        ;
+
+        
+    
+    
+            var circle_marker_7ec943fd2fbb351de53100b19becc128 = L.circleMarker(
+                [63.2681, 72.9466],
+                {"bubblingMouseEvents": true, "color": "#d02927", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d02927", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.0, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_43f3841167a765891ec1257bf1d1145b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bcc2a38893b4b26e243b259fe6370289 = $(`<div id="html_bcc2a38893b4b26e243b259fe6370289" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S28<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 190<br/>         <b>Avg/day:</b> 11.88<br/>         <b>Travel hrs:</b> 1.59<br/>         <b>Minority%:</b> 0.5         </div>`)[0];
+                popup_43f3841167a765891ec1257bf1d1145b.setContent(html_bcc2a38893b4b26e243b259fe6370289);
+            
+        
+
+        circle_marker_7ec943fd2fbb351de53100b19becc128.bindPopup(popup_43f3841167a765891ec1257bf1d1145b)
+        ;
+
+        
+    
+    
+            var circle_marker_214d14a907a42141211d617afe29cbc9 = L.circleMarker(
+                [-3.0481, 164.1528],
+                {"bubblingMouseEvents": true, "color": "#f6fbd0", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f6fbd0", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.473684210526316, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_2507dcb901364485c6945b955110da10 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_79d81c25bd2b965b46240da09c35b3fe = $(`<div id="html_79d81c25bd2b965b46240da09c35b3fe" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S29<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 55<br/>         <b>Avg/day:</b> 6.11<br/>         <b>Travel hrs:</b> 1.44<br/>         <b>Minority%:</b> 0.5         </div>`)[0];
+                popup_2507dcb901364485c6945b955110da10.setContent(html_79d81c25bd2b965b46240da09c35b3fe);
+            
+        
+
+        circle_marker_214d14a907a42141211d617afe29cbc9.bindPopup(popup_2507dcb901364485c6945b955110da10)
+        ;
+
+        
+    
+    
+            var circle_marker_26c502444e44df68d0a025dfeab75e9b = L.circleMarker(
+                [-15.1073, 11.2824],
+                {"bubblingMouseEvents": true, "color": "#fa9656", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fa9656", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.463157894736842, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_08c0995bc4da67f157482aec6cef9b4b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fb1cd370c50c28e9bc25e6b00cbc5f50 = $(`<div id="html_fb1cd370c50c28e9bc25e6b00cbc5f50" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S30<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 134<br/>         <b>Avg/day:</b> 9.57<br/>         <b>Travel hrs:</b> 1.63<br/>         <b>Minority%:</b> 0.14         </div>`)[0];
+                popup_08c0995bc4da67f157482aec6cef9b4b.setContent(html_fb1cd370c50c28e9bc25e6b00cbc5f50);
+            
+        
+
+        circle_marker_26c502444e44df68d0a025dfeab75e9b.bindPopup(popup_08c0995bc4da67f157482aec6cef9b4b)
+        ;
+
+        
+    
+    
+            var circle_marker_f32e9e4764f190bdcabd2549b88b178a = L.circleMarker(
+                [86.0137, -36.101],
+                {"bubblingMouseEvents": true, "color": "#dc3b2c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#dc3b2c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.505263157894737, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_d496ce09f93e777714ed380302dd6a65 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_77c3065e7600e138022337175d3e8cb3 = $(`<div id="html_77c3065e7600e138022337175d3e8cb3" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S31<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 103<br/>         <b>Avg/day:</b> 11.44<br/>         <b>Travel hrs:</b> 4.13<br/>         <b>Minority%:</b> 0.19         </div>`)[0];
+                popup_d496ce09f93e777714ed380302dd6a65.setContent(html_77c3065e7600e138022337175d3e8cb3);
+            
+        
+
+        circle_marker_f32e9e4764f190bdcabd2549b88b178a.bindPopup(popup_d496ce09f93e777714ed380302dd6a65)
+        ;
+
+        
+    
+    
+            var circle_marker_8bce916669ae971d19e1c045258d4618 = L.circleMarker(
+                [-53.8984, 163.3333],
+                {"bubblingMouseEvents": true, "color": "#fffbb9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fffbb9", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.23157894736842, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_40715290b8bfb9f271c16e399bc2e233 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8f34ef4aa5a43fe65f458901c3fc1e4c = $(`<div id="html_8f34ef4aa5a43fe65f458901c3fc1e4c" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S32<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 67<br/>         <b>Avg/day:</b> 6.7<br/>         <b>Travel hrs:</b> 1.76<br/>         <b>Minority%:</b> 0.27         </div>`)[0];
+                popup_40715290b8bfb9f271c16e399bc2e233.setContent(html_8f34ef4aa5a43fe65f458901c3fc1e4c);
+            
+        
+
+        circle_marker_8bce916669ae971d19e1c045258d4618.bindPopup(popup_40715290b8bfb9f271c16e399bc2e233)
+        ;
+
+        
+    
+    
+            var circle_marker_9398b78f5ddb59179556fcda5f268287 = L.circleMarker(
+                [-51.2353, 51.1597],
+                {"bubblingMouseEvents": true, "color": "#fdbb6d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdbb6d", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.421052631578947, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_ba868e71c615f23fe1f7e963065158bc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_34bfc65ec8717a654bc7c77db8db52e3 = $(`<div id="html_34bfc65ec8717a654bc7c77db8db52e3" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S33<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 70<br/>         <b>Avg/day:</b> 8.75<br/>         <b>Travel hrs:</b> 1.36<br/>         <b>Minority%:</b> 0.35         </div>`)[0];
+                popup_ba868e71c615f23fe1f7e963065158bc.setContent(html_34bfc65ec8717a654bc7c77db8db52e3);
+            
+        
+
+        circle_marker_9398b78f5ddb59179556fcda5f268287.bindPopup(popup_ba868e71c615f23fe1f7e963065158bc)
+        ;
+
+        
+    
+    
+            var circle_marker_765c8e8507199eb65125e868c272dca3 = L.circleMarker(
+                [-37.4639, -72.6659],
+                {"bubblingMouseEvents": true, "color": "#fdc576", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdc576", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.221052631578948, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_d565ec89a2dd80df827363b7fa153a33 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2ecd647d832043f5437b971f6ebf0761 = $(`<div id="html_2ecd647d832043f5437b971f6ebf0761" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S34<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 51<br/>         <b>Avg/day:</b> 8.5<br/>         <b>Travel hrs:</b> 2.77<br/>         <b>Minority%:</b> 0.29         </div>`)[0];
+                popup_d565ec89a2dd80df827363b7fa153a33.setContent(html_2ecd647d832043f5437b971f6ebf0761);
+            
+        
+
+        circle_marker_765c8e8507199eb65125e868c272dca3.bindPopup(popup_d565ec89a2dd80df827363b7fa153a33)
+        ;
+
+        
+    
+    
+            var circle_marker_2fbde7e17cccdd316480275ae2d35dae = L.circleMarker(
+                [-58.9037, -134.4729],
+                {"bubblingMouseEvents": true, "color": "#fcaa5f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fcaa5f", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.378947368421052, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_5b2eb4889a17acc9dbfca12149c6be23 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6d89d74e0c5cce4c89d9361bfdcfbb2c = $(`<div id="html_6d89d74e0c5cce4c89d9361bfdcfbb2c" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S35<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 101<br/>         <b>Avg/day:</b> 9.18<br/>         <b>Travel hrs:</b> 4.4<br/>         <b>Minority%:</b> 0.49         </div>`)[0];
+                popup_5b2eb4889a17acc9dbfca12149c6be23.setContent(html_6d89d74e0c5cce4c89d9361bfdcfbb2c);
+            
+        
+
+        circle_marker_2fbde7e17cccdd316480275ae2d35dae.bindPopup(popup_5b2eb4889a17acc9dbfca12149c6be23)
+        ;
+
+        
+    
+    
+            var circle_marker_bc0a7de7d55cd2db7ea13e0ab63bdbac = L.circleMarker(
+                [-21.7142, 123.3196],
+                {"bubblingMouseEvents": true, "color": "#fa9857", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fa9857", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.631578947368421, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_44e1bcf0353ff3bfa6711296a1d39836 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_01ddf4d65171ff7034578f16691faf3f = $(`<div id="html_01ddf4d65171ff7034578f16691faf3f" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S36<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 105<br/>         <b>Avg/day:</b> 9.55<br/>         <b>Travel hrs:</b> 1.59<br/>         <b>Minority%:</b> 0.38         </div>`)[0];
+                popup_44e1bcf0353ff3bfa6711296a1d39836.setContent(html_01ddf4d65171ff7034578f16691faf3f);
+            
+        
+
+        circle_marker_bc0a7de7d55cd2db7ea13e0ab63bdbac.bindPopup(popup_44e1bcf0353ff3bfa6711296a1d39836)
+        ;
+
+        
+    
+    
+            var circle_marker_5f7d94a715e502793aa0934302f344f3 = L.circleMarker(
+                [73.9502, -49.6146],
+                {"bubblingMouseEvents": true, "color": "#da362a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#da362a", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.56842105263158, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_d6b23cda263eab87e22b30cd7e747232 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9a8c27a78876b2c0a117e00d0f80d2da = $(`<div id="html_9a8c27a78876b2c0a117e00d0f80d2da" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S37<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 104<br/>         <b>Avg/day:</b> 11.56<br/>         <b>Travel hrs:</b> 0.85<br/>         <b>Minority%:</b> 0.15         </div>`)[0];
+                popup_d6b23cda263eab87e22b30cd7e747232.setContent(html_9a8c27a78876b2c0a117e00d0f80d2da);
+            
+        
+
+        circle_marker_5f7d94a715e502793aa0934302f344f3.bindPopup(popup_d6b23cda263eab87e22b30cd7e747232)
+        ;
+
+        
+    
+    
+            var circle_marker_fa01dfd5fd713f490fc34cfee524839d = L.circleMarker(
+                [20.7626, 57.7691],
+                {"bubblingMouseEvents": true, "color": "#fba05b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fba05b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.736842105263158, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_8398311486a98899a60a52ac2b83d1fc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0a650dc47591e9de652a307393a6b371 = $(`<div id="html_0a650dc47591e9de652a307393a6b371" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S38<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 75<br/>         <b>Avg/day:</b> 9.38<br/>         <b>Travel hrs:</b> 2.1<br/>         <b>Minority%:</b> 0.1         </div>`)[0];
+                popup_8398311486a98899a60a52ac2b83d1fc.setContent(html_0a650dc47591e9de652a307393a6b371);
+            
+        
+
+        circle_marker_fa01dfd5fd713f490fc34cfee524839d.bindPopup(popup_8398311486a98899a60a52ac2b83d1fc)
+        ;
+
+        
+    
+    
+            var circle_marker_fe9fd4bfae4d4e0bc96d6f8c0d11517e = L.circleMarker(
+                [-15.8496, -10.5061],
+                {"bubblingMouseEvents": true, "color": "#d42d27", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d42d27", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.694736842105263, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_3259f06365abf08196f920726c973adb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_777be084415636b3c9edc4971121a52e = $(`<div id="html_777be084415636b3c9edc4971121a52e" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S39<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 106<br/>         <b>Avg/day:</b> 11.78<br/>         <b>Travel hrs:</b> 3.86<br/>         <b>Minority%:</b> 0.36         </div>`)[0];
+                popup_3259f06365abf08196f920726c973adb.setContent(html_777be084415636b3c9edc4971121a52e);
+            
+        
+
+        circle_marker_fe9fd4bfae4d4e0bc96d6f8c0d11517e.bindPopup(popup_3259f06365abf08196f920726c973adb)
+        ;
+
+        
+    
+    
+            var circle_marker_71ddecf575cd11109e740aace3100d6a = L.circleMarker(
+                [78.1939, -108.3853],
+                {"bubblingMouseEvents": true, "color": "#f57245", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f57245", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.505263157894737, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_60ca50c84233915d1258c2fdfa4777b8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b578e1019f89e4bd54ef6a673233e893 = $(`<div id="html_b578e1019f89e4bd54ef6a673233e893" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S40<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 103<br/>         <b>Avg/day:</b> 10.3<br/>         <b>Travel hrs:</b> 2.98<br/>         <b>Minority%:</b> 0.12         </div>`)[0];
+                popup_60ca50c84233915d1258c2fdfa4777b8.setContent(html_b578e1019f89e4bd54ef6a673233e893);
+            
+        
+
+        circle_marker_71ddecf575cd11109e740aace3100d6a.bindPopup(popup_60ca50c84233915d1258c2fdfa4777b8)
+        ;
+
+        
+    
+    
+            var circle_marker_82613e1757048b05732e643906941f85 = L.circleMarker(
+                [-81.2764, 36.6072],
+                {"bubblingMouseEvents": true, "color": "#ad0826", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ad0826", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.442105263157895, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_96fb39f20571ec29f150032a762c180c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_494b132cccd46d0b6ba32a505f1a1d2a = $(`<div id="html_494b132cccd46d0b6ba32a505f1a1d2a" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S41<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 102<br/>         <b>Avg/day:</b> 12.75<br/>         <b>Travel hrs:</b> 4.18<br/>         <b>Minority%:</b> 0.4         </div>`)[0];
+                popup_96fb39f20571ec29f150032a762c180c.setContent(html_494b132cccd46d0b6ba32a505f1a1d2a);
+            
+        
+
+        circle_marker_82613e1757048b05732e643906941f85.bindPopup(popup_96fb39f20571ec29f150032a762c180c)
+        ;
+
+        
+    
+    
+            var circle_marker_9850aa08e0158c6a2e0dc565edd2f434 = L.circleMarker(
+                [-52.1503, -158.1541],
+                {"bubblingMouseEvents": true, "color": "#fdb567", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb567", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.052631578947368, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_df01e5663ad55742d61f1f0ae4d3a130 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ce5e5022afe1ae50d8cad8d94bcba422 = $(`<div id="html_ce5e5022afe1ae50d8cad8d94bcba422" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S42<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 80<br/>         <b>Avg/day:</b> 8.89<br/>         <b>Travel hrs:</b> 4.82<br/>         <b>Minority%:</b> 0.19         </div>`)[0];
+                popup_df01e5663ad55742d61f1f0ae4d3a130.setContent(html_ce5e5022afe1ae50d8cad8d94bcba422);
+            
+        
+
+        circle_marker_9850aa08e0158c6a2e0dc565edd2f434.bindPopup(popup_df01e5663ad55742d61f1f0ae4d3a130)
+        ;
+
+        
+    
+    
+            var circle_marker_965f6cf456425411330fc59f454fbcc1 = L.circleMarker(
+                [11.8599, -31.1967],
+                {"bubblingMouseEvents": true, "color": "#f57547", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f57547", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.357894736842105, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_ba20d3d23d41e8563155fb504cf836d3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_aff1bc61e4eaeff6f39fb0ac59b45a16 = $(`<div id="html_aff1bc61e4eaeff6f39fb0ac59b45a16" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S43<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 164<br/>         <b>Avg/day:</b> 10.25<br/>         <b>Travel hrs:</b> 4.07<br/>         <b>Minority%:</b> 0.2         </div>`)[0];
+                popup_ba20d3d23d41e8563155fb504cf836d3.setContent(html_aff1bc61e4eaeff6f39fb0ac59b45a16);
+            
+        
+
+        circle_marker_965f6cf456425411330fc59f454fbcc1.bindPopup(popup_ba20d3d23d41e8563155fb504cf836d3)
+        ;
+
+        
+    
+    
+            var circle_marker_5db84dcfbd65d2ba53de1dbdd822a600 = L.circleMarker(
+                [20.7995, 16.7814],
+                {"bubblingMouseEvents": true, "color": "#feca7c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feca7c", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.736842105263158, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_e594bce2d24fe5181a3ebe6ff1807a50 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e583e3d6ad896d41557344d054bde186 = $(`<div id="html_e583e3d6ad896d41557344d054bde186" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S44<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 75<br/>         <b>Avg/day:</b> 8.33<br/>         <b>Travel hrs:</b> 3.22<br/>         <b>Minority%:</b> 0.05         </div>`)[0];
+                popup_e594bce2d24fe5181a3ebe6ff1807a50.setContent(html_e583e3d6ad896d41557344d054bde186);
+            
+        
+
+        circle_marker_5db84dcfbd65d2ba53de1dbdd822a600.bindPopup(popup_e594bce2d24fe5181a3ebe6ff1807a50)
+        ;
+
+        
+    
+    
+            var circle_marker_007797befc2137d3942a8447569ebcf8 = L.circleMarker(
+                [-82.8796, -23.0231],
+                {"bubblingMouseEvents": true, "color": "#fecc7e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fecc7e", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.821052631578947, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_31520a0842525f01329033692339d577 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d054e25d8b65d973ec2c9d231918612b = $(`<div id="html_d054e25d8b65d973ec2c9d231918612b" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S45<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 108<br/>         <b>Avg/day:</b> 8.31<br/>         <b>Travel hrs:</b> 2.72<br/>         <b>Minority%:</b> 0.37         </div>`)[0];
+                popup_31520a0842525f01329033692339d577.setContent(html_d054e25d8b65d973ec2c9d231918612b);
+            
+        
+
+        circle_marker_007797befc2137d3942a8447569ebcf8.bindPopup(popup_31520a0842525f01329033692339d577)
+        ;
+
+        
+    
+    
+            var circle_marker_e8860ae8dd52361bacd581b878028b4d = L.circleMarker(
+                [-17.453, 89.522],
+                {"bubblingMouseEvents": true, "color": "#da362a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#da362a", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.56842105263158, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_fd253f2d42a3f97cb7e8eace53ef0b4e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1083e23eb127769e18349cd2a1d8e758 = $(`<div id="html_1083e23eb127769e18349cd2a1d8e758" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S46<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 104<br/>         <b>Avg/day:</b> 11.56<br/>         <b>Travel hrs:</b> 0.68<br/>         <b>Minority%:</b> 0.1         </div>`)[0];
+                popup_fd253f2d42a3f97cb7e8eace53ef0b4e.setContent(html_1083e23eb127769e18349cd2a1d8e758);
+            
+        
+
+        circle_marker_e8860ae8dd52361bacd581b878028b4d.bindPopup(popup_fd253f2d42a3f97cb7e8eace53ef0b4e)
+        ;
+
+        
+    
+    
+            var circle_marker_f8ace3dd97490d3a2e4f85a50ca8bf4a = L.circleMarker(
+                [26.8477, 118.053],
+                {"bubblingMouseEvents": true, "color": "#e34933", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e34933", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.621052631578948, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_f7aee1fb4a6e8147caee52bb2580426f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7848badcd5a2837131e7e952ebf799ea = $(`<div id="html_7848badcd5a2837131e7e952ebf799ea" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S47<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 89<br/>         <b>Avg/day:</b> 11.12<br/>         <b>Travel hrs:</b> 4.93<br/>         <b>Minority%:</b> 0.4         </div>`)[0];
+                popup_f7aee1fb4a6e8147caee52bb2580426f.setContent(html_7848badcd5a2837131e7e952ebf799ea);
+            
+        
+
+        circle_marker_f8ace3dd97490d3a2e4f85a50ca8bf4a.bindPopup(popup_f7aee1fb4a6e8147caee52bb2580426f)
+        ;
+
+        
+    
+    
+            var circle_marker_6f35ce5ee043422d3b3326f9623b4b1c = L.circleMarker(
+                [35.6527, 97.6475],
+                {"bubblingMouseEvents": true, "color": "#fca85e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fca85e", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.578947368421051, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_cc955b185b4260c7c2b3bc41969f7daa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c0f39108e5fb91af5d404eeaa316ee11 = $(`<div id="html_c0f39108e5fb91af5d404eeaa316ee11" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S48<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 120<br/>         <b>Avg/day:</b> 9.23<br/>         <b>Travel hrs:</b> 2.23<br/>         <b>Minority%:</b> 0.27         </div>`)[0];
+                popup_cc955b185b4260c7c2b3bc41969f7daa.setContent(html_c0f39108e5fb91af5d404eeaa316ee11);
+            
+        
+
+        circle_marker_6f35ce5ee043422d3b3326f9623b4b1c.bindPopup(popup_cc955b185b4260c7c2b3bc41969f7daa)
+        ;
+
+        
+    
+    
+            var circle_marker_456a794eb18471d5aa09046397d816b1 = L.circleMarker(
+                [24.8652, -166.0273],
+                {"bubblingMouseEvents": true, "color": "#fdc374", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdc374", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.936842105263157, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_6ff280bd30b908ad3ce061c1cb61b74d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4b0460a1a6edf786bfa95bbfdb2c72d7 = $(`<div id="html_4b0460a1a6edf786bfa95bbfdb2c72d7" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S49<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 94<br/>         <b>Avg/day:</b> 8.55<br/>         <b>Travel hrs:</b> 1.19<br/>         <b>Minority%:</b> 0.4         </div>`)[0];
+                popup_6ff280bd30b908ad3ce061c1cb61b74d.setContent(html_4b0460a1a6edf786bfa95bbfdb2c72d7);
+            
+        
+
+        circle_marker_456a794eb18471d5aa09046397d816b1.bindPopup(popup_6ff280bd30b908ad3ce061c1cb61b74d)
+        ;
+
+        
+    
+    
+            var circle_marker_61af86d1230f912269fbff2df78e5c61 = L.circleMarker(
+                [-32.2986, -110.1136],
+                {"bubblingMouseEvents": true, "color": "#c82227", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c82227", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.673684210526316, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_333cf83fd0b6202926edd29daf9fde37);
+        
+    
+        var popup_7424809e2b5d899bef7545c593cc9392 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d4cfd70c05abf0821848bd533a4bd5c0 = $(`<div id="html_d4cfd70c05abf0821848bd533a4bd5c0" style="width: 100.0%; height: 100.0%;">         <b>Site:</b> S50<br/>         <b>Region:</b> <br/>         <b>Total Enrolled:</b> 169<br/>         <b>Avg/day:</b> 12.07<br/>         <b>Travel hrs:</b> 3.5<br/>         <b>Minority%:</b> 0.31         </div>`)[0];
+                popup_7424809e2b5d899bef7545c593cc9392.setContent(html_d4cfd70c05abf0821848bd533a4bd5c0);
+            
+        
+
+        circle_marker_61af86d1230f912269fbff2df78e5c61.bindPopup(popup_7424809e2b5d899bef7545c593cc9392)
+        ;
+
+        
+    
+    
+            marker_cluster_333cf83fd0b6202926edd29daf9fde37.addTo(map_358fff65157b6624b75ed40b556fff00);
+        
+</script>
+</html>
